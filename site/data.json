@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-26T22:00:28+00:00",
+ "generated_at": "2026-11-27T21:43:44+00:00",
  "cdc": null,
  "regions": [
   {
@@ -22,11 +22,46 @@
    ],
    "news": [
     {
+     "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kU2puTzAxZ3ktbE1vNzU0RU9xZTlMYzIyb3JRaENuSnJJdnllQUJDeWs3TElwZmJmYU84dkFsc1ZKaEw0N2dTUHFVSlktVE91ejM0TG10YkRVellCcXo2X3VR?oc=5",
+     "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+     "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+     "new": false
+    },
+    {
      "title": "The US lost its measles elimination status. Here's what we should do next. | GUEST COMMENTARY - Baltimore Sun",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vMk14Tkh6eGNZdFgtQjUtRHNtNzVxY2hhOFFOTW9ETWN4WXhDY1MzbXo0RXdQbUpiRWx1RjZ0enJuNDhkd0tpc21SRHZRVkc2V2IyMjNoblBBcTh2ZEg1Z2dNaFd1ampESkc5YXl5RDd1NHNHNEE?oc=5",
      "published": "Tue, 24 Nov 2026 19:35:16 GMT",
      "source": "Baltimore Sun",
      "new": false
+    },
+    {
+     "title": "US loses measles elimination status after nearly three decades - Maryland Daily Record",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSGFCQmQ2WkVnakhjOGZpSUtFVU1YVTc5S19nWUhNTTR2NW5pZnpPVVN3R1NMUjA1c2g1X3NLVHBIMDRCVDBrRW1jVlR4Y2tUaUllT3BqdHcyZ2FlQ2FNQUZGYXhzRXNuckFSUDlZOEhlb0ZTWXFLZWVJaElNRzlHZFVZOU50YW5uLW9KZlRwWVp3eTA?oc=5",
+     "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+     "source": "Maryland Daily Record",
+     "new": false
+    },
+    {
+     "title": "https://marylandreporter.com/2025/10/25/freedom-bank-wins-an-award-in-dubai - MarylandReporter.com",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVlVaQXRGQk50dVZPdzNlLXEzVC1TV185blZmOGMxRTRxdGNwbzVncUJNZXZEaTIwZ2M2bzlhbEktMmF4SHF3Q0ZXNHplTkIxQklJeGdoR1lDOUdZX3NYTEhhdVhITUlJSXBCYWc4UG94WWdJQWdwMkxSdWttQmJHbGZhQlRyRmhfSHZ6dnVWdTlfcEVjY0p3ZkRxMzluUW5EYVQxYVMxYXVCS1l0a0hITGswRW45Wllsa2tudGZBaGZrTE1GaWdkcnlHM3BpWGx1cVpXcnhyMlg5SGxZcUl1djI1YlU2cFlyRkhNdU9lTXBWVUc5aGtyZ0J4NWkzZTlXVGc?oc=5",
+     "published": "Wed, 18 Nov 2026 08:00:00 GMT",
+     "source": "MarylandReporter.com",
+     "new": false
+    },
+    {
+     "title": "The U.S. Has Lost Its Measles Elimination Status. Here's What That Means For Southern Maryland - The BayNet",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcWJHZUYwTWp6dU1ibkhvak11cDVBZV9qQTJKTUNKNHpnaDJRWGRrNFljSWtiMXBKZjZKbnVhUGJYY3U5NUx2WkJkc0hpMUI4ZDhHcWQxR1ZvVmJCUkwtbW11TFdmUmhKYUY2cE9TRGVIbGVOdVpYb3kxVGd4LVkwYnAtLTJIWUg5UFdINi02b0RXeWJiUXVTT2R0blJ4WnNtVU5OYlpIYV9zOTNUNExIQmlZTjE?oc=5",
+     "published": "Mon, 23 Nov 2026 15:09:53 GMT",
+     "source": "The BayNet",
+     "new": false
+    },
+    {
+     "title": "U.S. Loses Measles Elimination Status: What To Know In Maryland - Patch",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWE1pLXFndE5BSXJnUGdmTEg2cVFkTHhpVmlBeDRaa2dPcXBxNzI4TFhYYzRwQWMyRUdMMzQ4SnZiRHJBWmxKbmlSMkpsYUZwUzZzY0xOaTJiam5ZV0tDQzRBTzlLUWZDOWhUQmR1eHpXeFNMSFl3SnBhamN2RVdMMHhIZktjUldkd2R6RWIxUE5VSmFRLUlj?oc=5",
+     "published": "Fri, 20 Nov 2026 19:31:13 GMT",
+     "source": "Patch",
+     "new": true
     },
     {
      "title": "Maryland warns of possible measles exposure at three Ocean City locations - Maryland Matters",
@@ -36,45 +71,10 @@
      "new": false
     },
     {
-     "title": "Measles is back in MD. Here's how to protect your kids - Maryland Daily Record",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ09HcU5XdURMVFNMTlV5RjlLanExY2ExOWM3WnI4ek5kRkdKelhCQ1E4TXo1c19aSGdNRWNDNUFYZDVQTElkMmhtRmtqcDRhZ3hka1FjZW1sVE9wRWdYSHUyWkJxUzNXemFERnpJUnpTZnJwd1BocTg2WEpOVzBzZGR1ZXN5bDgzc1RSVkZpaHI4dEda?oc=5",
-     "published": "Fri, 18 Sep 2026 07:00:00 GMT",
-     "source": "Maryland Daily Record",
-     "new": false
-    },
-    {
-     "title": "U.S. Loses Measles Elimination Status: What To Know In Maryland - Patch",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWE1pLXFndE5BSXJnUGdmTEg2cVFkTHhpVmlBeDRaa2dPcXBxNzI4TFhYYzRwQWMyRUdMMzQ4SnZiRHJBWmxKbmlSMkpsYUZwUzZzY0xOaTJiam5ZV0tDQzRBTzlLUWZDOWhUQmR1eHpXeFNMSFl3SnBhamN2RVdMMHhIZktjUldkd2R6RWIxUE5VSmFRLUlj0gGwAUFVX3lxTE9qb0hqVm41eGtNUF9COVV1NDVETFN4Zk8xUWhOZUV6Q2E2SFVqcUJvWWg4c2NaXzdJS05FVkw4T2NqUmVlWUZ6NTk3OUVBeWthU2pWbUNtLVhBdW9oNWFEWDNRQV9wU0tiNnhKVHctcDIxNGdiYzFqNkw2MjRaQXF2bDh5WE55dlUtLVJQTHhSWmxYUTY1M0JKRG1sNk8xMkxDdFpubjEyYW16QjE4NGdx?oc=5",
-     "published": "Fri, 20 Nov 2026 19:31:13 GMT",
-     "source": "Patch",
-     "new": false
-    },
-    {
      "title": "These 248 Maryland schools are most vulnerable to measles outbreaks - The Baltimore Banner",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZE5oU1FtQlo0cTRKYWNvZWsxSEc3ZlhTSzNXTXpLcThxencxcmFHZ1g0RnhvNHIzNVB0bV9CaTZKWmRDdEoxem1QeU83b3N5UTVad3dodVpCOGEwUGFPTUpXQnlOSnJRWkJvTVJBY3VwZTd5SjgtU3p1SGRmS2pXcTZ4dzA5Szh1REhIUWV5a3gyb3UyRElqdGN6TGg0TEZYQXFnbVEtVG5XSmJPTFJLZlpQdlhFWVVaWkJj?oc=5",
      "published": "Wed, 07 Oct 2026 07:00:00 GMT",
      "source": "The Baltimore Banner",
-     "new": false
-    },
-    {
-     "title": "Maryland warns of possible measles exposure in Ocean City during Labor Day weekend - WBAL-TV",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GcmprVXczbDZmcFZhX3dQVk1iQjk5UVl2LWpyeWpzZ3F0akJnWVlmc0xkWkRGRHY0S2lOZi1nMVhmbjFHLXdsRlJ2VUFXRGZudkF4QjN2WnpSX1h4Q282Z3B6ZUJDcEFxTm9GNmRWMldWd19TSUh2ZEM3WDF5UQ?oc=5",
-     "published": "Wed, 16 Sep 2026 07:00:00 GMT",
-     "source": "WBAL-TV",
-     "new": false
-    },
-    {
-     "title": "https://marylandreporter.com/2025/10/25/freedom-bank-wins-an-award-in-dubai - MarylandReporter.com",
-     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVlVaQXRGQk50dVZPdzNlLXEzVC1TV185blZmOGMxRTRxdGNwbzVncUJNZXZEaTIwZ2M2bzlhbEktMmF4SHF3Q0ZXNHplTkIxQklJeGdoR1lDOUdZX3NYTEhhdVhITUlJSXBCYWc4UG94WWdJQWdwMkxSdWttQmJHbGZhQlRyRmhfSHZ6dnVWdTlfcEVjY0p3ZkRxMzluUW5EYVQxYVMxYXVCS1l0a0hITGswRW45Wllsa2tudGZBaGZrTE1GaWdkcnlHM3BpWGx1cVpXcnhyMlg5SGxZcUl1djI1YlU2cFlyRkhNdU9lTXBWVUc5aGtyZ0J4NWkzZTlXVGc?oc=5",
-     "published": "Wed, 18 Nov 2026 13:35:36 GMT",
-     "source": "MarylandReporter.com",
-     "new": false
-    },
-    {
-     "title": "The U.S. Has Lost Its Measles Elimination Status. Here's What That Means For Southern Maryland - The BayNet",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcWJHZUYwTWp6dU1ibkhvak11cDVBZV9qQTJKTUNKNHpnaDJRWGRrNFljSWtiMXBKZjZKbnVhUGJYY3U5NUx2WkJkc0hpMUI4ZDhHcWQxR1ZvVmJCUkwtbW11TFdmUmhKYUY2cE9TRGVIbGVOdVpYb3kxVGd4LVkwYnAtLTJIWUg5UFdINi02b0RXeWJiUXVTT2R0blJ4WnNtVU5OYlpIYV9zOTNUNExIQmlZTjE?oc=5",
-     "published": "Mon, 23 Nov 2026 15:09:53 GMT",
-     "source": "The BayNet",
      "new": false
     },
     {
@@ -92,17 +92,17 @@
      "new": false
     },
     {
-     "title": "US loses measles elimination status amid record cases - FOX 5 DC",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fTXdvTklsMlNqc2tQV3J4Y0tMeXlkTUNuNVZGdEVOcDMzaVVEQ1VJOEp6eXk0eEwtem5SdFFpY3dFMkFRRTR3aVZUWlRiVXFjYUR5R3VXSy1MR1dTeFHSAWNBVV95cUxQUnY1U2lTUlk2YW81SmxQLTJLb3J3VGg4UHNWNm5ySTZLd2pROTEwSW1zLUFjRVAyQjBxa1NPNUZMUUl0b29qZ3JqSHROc25oZ214R3ZfTUNlMk1valg4enY0VFE?oc=5",
-     "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-     "source": "FOX 5 DC",
-     "new": false
-    },
-    {
      "title": "New measles cases confirmed in 2 Prince George's County residents who traveled internationally - WBAL-TV",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMEh2VFpiV0lCUmtRLUxDRkdXWXdDS3lPQmJMU3oyZlc2TURqUjQ4dmdYTFV4bGd6TTlvNDFEcjNoY1k3MDMyWXVFZ3VLeDJ1R1VqdW9DMG1SM2VkN1pnU3dIUWQ3SkZ6bUoxQk9uR0o1cFUyakkwemozR0JZOHBtNFlzdTJOQWQ4WVktdFFxSHBkc0FiWHRORUNmVkRQZnlMZnMw?oc=5",
      "published": "Fri, 21 Mar 2025 07:00:00 GMT",
      "source": "WBAL-TV",
+     "new": false
+    },
+    {
+     "title": "2 measles cases confirmed in Prince George's County, after traveling abroad - WUSA9",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZkVud1JjNFI3amptTjdDa2xwaVlaZThVb0VuX2ljLTV5ZWJtdjd3U1NHV3h4LWVxRFlYRTUtS0tZSWdPdjY0ejNpanpub0h3MWctQ2FNWlZtWGtybmtybElVLWxYcDg3R04xb0Y5RGRWYVVKTXRhRDhLdnNUcXNvU1hjazF3OG9CZXhUejMxaUtUSlNRalBLU1JTcDIxcHd5NFRQZ3l6alVsek9zdVVjcl9lY1U3cGswRUxGLWQxU1J6TFcwNmdiS0MwUVFhY2d0eTc1TnR2UWtMUmM?oc=5",
+     "published": "Thu, 20 Mar 2025 07:00:00 GMT",
+     "source": "WUSA9",
      "new": false
     }
    ]
@@ -190,31 +190,31 @@
      "new": false
     },
     {
-     "title": "The U.S. lost \u201celimination status\u201d for measles. How is Pima County faring? - AZPM",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONTFRcUNjZVI1azJnSzY0bmZOMDdDRG1hOXU1bk05WWJOc2ppVnplQ1hjajV2TGIzTFdacEktV1NrYTIyZk1BSEdnb1VQSmlDTS1YdFJoRUxRaUtoVEhxMWFFb2pqdUhuRk42WEx2TUI3VEZ1bTNkcm5PSkJ4MVhvbnBXR2JraDkwOU80NnE2aDZTOXB3M0EzUlVuZFZOZmt3NWVxNFVXdmhvT0NXYVVxYlRSVFR4amhT?oc=5",
-     "published": "Fri, 20 Nov 2026 21:59:00 GMT",
-     "source": "AZPM",
+     "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kU2puTzAxZ3ktbE1vNzU0RU9xZTlMYzIyb3JRaENuSnJJdnllQUJDeWs3TElwZmJmYU84dkFsc1ZKaEw0N2dTUHFVSlktVE91ejM0TG10YkRVellCcXo2X3VR?oc=5",
+     "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+     "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+     "new": false
+    },
+    {
+     "title": "US reportedly loses measles elimination status after Maricopa County cases hit 30-year high - AZ Family",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX1h4RktFVDU0RngyeC05T1hXYmRTdldPTXhDOUhjOW94M05ZZEtDcUVjc3lWZ0FuZkZOMkpCbG5OMHBIMkpzNXZObWYxaEhMLVlQR2UxdW11M2xBMEg3UjFZYW44dlhoUTB1c1MwRU84VmQ2QlN4RGZRckdvLUU0Ym05aDVyMWNxYmh4MVZoaGwyTHRmYXJRZU1SY0psRTBZT3h5Y1JLTDAtZ3lrTlVIOEVJX3VxUjJ5WTVVT2lOQQ?oc=5",
+     "published": "Sun, 15 Nov 2026 08:00:00 GMT",
+     "source": "AZ Family",
+     "new": false
+    },
+    {
+     "title": "As U.S. loses measles elimination status, vaccination rates in Arizona continue to fall - KJZZ",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTWdPWDNHRGctcXF0cU1Ic2tEZkgtb3JNeTVtOFFDR19ES1RMeHFlZFFkUU12YXJHdkhqYWVOcjAwZjFqbk43a0RhVEFHNGVvOVg3a05PMmozdHJpQTBKcmxXVTkyM1hWYzB1eVM1TVpaWkRLOEY2b0t2eExGMFhZVlhfMWxfeWhndkFmM2o5ZWxqckFOY2FnM2lXeXMzYUg0WWRBYUIxTXRVSVQycjU0M1NnWU1UeEdkUGw0OXRZdnM3Tjg?oc=5",
+     "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+     "source": "KJZZ",
      "new": false
     },
     {
      "title": "Measles are officially back: Arizona shoulders part of the blame - Phoenix New Times",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sMmNaeWtoSGlITExTLTh3a0Q5WC1hVTloS1lTakRqSFBhS2ZYdmlTeHREYjdrNDJnRzk1aWlqcGtMSXZHWUYyTUozSlcxVnZlTlhWRk1hYmE2RHl5VjctV09SOUpXX25RclVTMElJbUtkMzYxY244XzlSS2Mwanc?oc=5",
-     "published": "Thu, 19 Nov 2026 19:36:30 GMT",
+     "published": "Thu, 19 Nov 2026 08:00:00 GMT",
      "source": "Phoenix New Times",
-     "new": false
-    },
-    {
-     "title": "Multiple Public Exposures to Measles Identified in Maricopa County - Maricopa County (.gov)",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLeTc1UUdLVGtwOHhEQmJzaTBfRnc3ZzIyM1phZ2ttSllhM3RvejF3UXhmT3UzeG9tV0RkN19KWjBQUVlGbjVZVVhpX1J2R0lBOFBwN2VrY0hmTUlEVll5eGF3?oc=5",
-     "published": "Tue, 21 Jul 2026 22:44:19 GMT",
-     "source": "Maricopa County (.gov)",
-     "new": false
-    },
-    {
-     "title": "Arizona measles outbreak raises school concerns as vaccination rates drop - AZ Family",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWE53eUE5YTFMaGt0UFR6UEZxT2hnVm9YdS1ucFI1Y24tV3ZwUXBfRHVVS2ZISEtITHZzcmhqNkd3QUNyWlY4aGN0ZjROUnN4alJydU51ZElBTHAyeG9pQU1aaVkzTEZ2eC1UNEg1d05ZT3ktY2s1NmxKLXFQWUhBSnM0VWFLak5iQTZJUFpsWHJIQjFmeTlLeGpNU25nc2ZKMHlNV0hsUnpjVmvSAb8BQVVfeXFMTlFsSWh1dU54RUVhQXJGb2dfVzdvczhlc3dGSnNHRXVRLTZKekIxd3FNYnRVaVR5TU5IdVZ0ak9iQVdEdEpObHhjLXZBbmMtU1hFc0NWMEg5MTBUdXU5bWRHajltamQzVnRiclJQUC0tNXBXNzVYTXc4c1ViaTZyRlctWFB6NGVsaUVPVlZOTDVtNzFvMnpXNVRGejlFaUlQVjEtUHgwNUpYNTBERm9fYjdPR3l3ZVMyZjNpRDJpTkU?oc=5",
-     "published": "Fri, 24 Jul 2026 07:00:00 GMT",
-     "source": "AZ Family",
      "new": false
     }
    ]
