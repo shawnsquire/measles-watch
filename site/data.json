@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T20:39:12+00:00",
+ "generated_at": "2026-11-29T21:01:37+00:00",
  "cdc": null,
  "regions": [
   {
@@ -22,73 +22,17 @@
    ],
    "news": [
     {
-     "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kU2puTzAxZ3ktbE1vNzU0RU9xZTlMYzIyb3JRaENuSnJJdnllQUJDeWs3TElwZmJmYU84dkFsc1ZKaEw0N2dTUHFVSlktVE91ejM0TG10YkRVellCcXo2X3VR?oc=5",
-     "published": "Wed, 25 Nov 2026 08:00:00 GMT",
-     "source": "Centers for Disease Control and Prevention | CDC (.gov)",
-     "new": false
-    },
-    {
-     "title": "Measles Cases Continue to Increase in Delaware & Maryland - WGMD - The Talk of Delmarva",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMXZxcjNmbXA1Um9WMERnVEJJZjJRRDZ6cWhWMElwZS1ZaHNGd3FLVWo1eEp4QVItdzhucktxUDEybU5uMFVOTlJDVnExX2tWZkZReFZxVTE2MzNRR01OVTRXZGJjcVh4R3RXdU5DMzMxWlFtQkxnX0loSGl4U2ZHSWZTVQ?oc=5",
-     "published": "Sat, 28 Nov 2026 16:06:02 GMT",
-     "source": "WGMD - The Talk of Delmarva",
-     "new": true
-    },
-    {
-     "title": "Measles is back in MD. Here's how to protect your kids - Maryland Daily Record",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ09HcU5XdURMVFNMTlV5RjlLanExY2ExOWM3WnI4ek5kRkdKelhCQ1E4TXo1c19aSGdNRWNDNUFYZDVQTElkMmhtRmtqcDRhZ3hka1FjZW1sVE9wRWdYSHUyWkJxUzNXemFERnpJUnpTZnJwd1BocTg2WEpOVzBzZGR1ZXN5bDgzc1RSVkZpaHI4dEda?oc=5",
-     "published": "Fri, 18 Sep 2026 07:00:00 GMT",
-     "source": "Maryland Daily Record",
-     "new": false
-    },
-    {
-     "title": "Maryland warns of possible measles exposure at three Ocean City locations - Maryland Matters",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUGs4clZnVGNJQ2xCcVg5QkRON0VQNjBKYnN1QUZ0elZRQk01bjNhZFA1SDJnYVQ5azN0UVNaSmFkbkpOUFFGWDRXZGFaV1VRUGZZQVpPWVZSclhPcXI1d2syR01aTWZ6Y0prbkdXaXVURzlCQk8xQ2tBbWVqbm1vTWp0QmxzeWU3azRodVJrN2lJVktZV3IyMUQydHN0OXhtLWxnY0U2eERVNEFEQzhiZk5vWQ?oc=5",
-     "published": "Thu, 17 Sep 2026 07:00:00 GMT",
-     "source": "Maryland Matters",
-     "new": false
-    },
-    {
-     "title": "The US lost its measles elimination status. Here's what we should do next. | GUEST COMMENTARY - Baltimore Sun",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vMk14Tkh6eGNZdFgtQjUtRHNtNzVxY2hhOFFOTW9ETWN4WXhDY1MzbXo0RXdQbUpiRWx1RjZ0enJuNDhkd0tpc21SRHZRVkc2V2IyMjNoblBBcTh2ZEg1Z2dNaFd1ampESkc5YXl5RDd1NHNHNEE?oc=5",
-     "published": "Tue, 24 Nov 2026 19:35:16 GMT",
-     "source": "Baltimore Sun",
-     "new": false
-    },
-    {
-     "title": "These 248 Maryland schools are most vulnerable to measles outbreaks - The Baltimore Banner",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZE5oU1FtQlo0cTRKYWNvZWsxSEc3ZlhTSzNXTXpLcThxencxcmFHZ1g0RnhvNHIzNVB0bV9CaTZKWmRDdEoxem1QeU83b3N5UTVad3dodVpCOGEwUGFPTUpXQnlOSnJRWkJvTVJBY3VwZTd5SjgtU3p1SGRmS2pXcTZ4dzA5Szh1REhIUWV5a3gyb3UyRElqdGN6TGg0TEZYQXFnbVEtVG5XSmJPTFJLZlpQdlhFWVVaWkJj?oc=5",
-     "published": "Wed, 07 Oct 2026 07:00:00 GMT",
-     "source": "The Baltimore Banner",
-     "new": false
-    },
-    {
-     "title": "Maryland warns of possible measles exposure in Ocean City during Labor Day weekend - WBAL-TV",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GcmprVXczbDZmcFZhX3dQVk1iQjk5UVl2LWpyeWpzZ3F0akJnWVlmc0xkWkRGRHY0S2lOZi1nMVhmbjFHLXdsRlJ2VUFXRGZudkF4QjN2WnpSX1h4Q282Z3B6ZUJDcEFxTm9GNmRWMldWd19TSUh2ZEM3WDF5UQ?oc=5",
-     "published": "Wed, 16 Sep 2026 07:00:00 GMT",
+     "title": "New measles cases confirmed in 2 Prince George's County residents who traveled internationally - WBAL-TV",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMEh2VFpiV0lCUmtRLUxDRkdXWXdDS3lPQmJMU3oyZlc2TURqUjQ4dmdYTFV4bGd6TTlvNDFEcjNoY1k3MDMyWXVFZ3VLeDJ1R1VqdW9DMG1SM2VkN1pnU3dIUWQ3SkZ6bUoxQk9uR0o1cFUyakkwemozR0JZOHBtNFlzdTJOQWQ4WVktdFFxSHBkc0FiWHRORUNmVkRQZnlMZnMw?oc=5",
+     "published": "Fri, 21 Mar 2025 07:00:00 GMT",
      "source": "WBAL-TV",
      "new": false
     },
     {
-     "title": "Maryland declares measles outbreak in 3 counties - NBC4 Washington",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd2pIZ2x0UV9yWEhfSFlyTzktWVVsM1JaZ21Ednk4RDhJX3E0SlBZOXlvVHZZZlAzM2ZZZ2ctTXNqaEhQdUVBVDFwbDJoQ3VQNkU3T1Rma0t4NDdfU1B0a01GeUpadzhLMHV5NGhxajRMa1lFZmN2czdKTVhGR2xudXNNdWxhdnNKTVlybnVfMUYyZEh1RkYzTXowcmwxQVBL0gGoAUFVX3lxTE1SUVRKRXYwT3RzcWQ1Wm5pNTRxZFp1RUJ3b3prWDd2Wm9MOHVNeHJZNkoxLWF3MjNPRDVsSzhmQlRGNWtVMWFmQXlTOTNOcVhqcTRQd29nbmozUHpoeTR6b3JkSG1tSDl4bjk5cm4wbHhyaFg0QXR6eEFGUktPbmVBNXk4WnZINlJPaW9UNWd1SlRUR01heE5mNGRVeG1YS01CcGE4Szl4MA?oc=5",
-     "published": "Mon, 24 Aug 2026 07:00:00 GMT",
-     "source": "NBC4 Washington",
-     "new": false
-    },
-    {
-     "title": "9 measles-related deaths reported in US, though real number may be higher - FOX 5 DC",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOHVZREdNVFhqcnlIZm05V3REbGducDBCUjBMSEFQTnRJdFFBTmhVbk80a2VIMEFHbUJCekR1c1VZSDFmN2JSeW5xLUtPWUVoQkVKcTNvYmd1ZXVBQmdrc01zTTNDeF9MRzZ2ZUZtLW51ejBWRWg0TmtvSkdaeENJX0pmcndSZEJHSjMtdTRyUW9vVThnWDlLQmE1UmluUQ?oc=5",
-     "published": "Thu, 26 Nov 2026 03:16:45 GMT",
-     "source": "FOX 5 DC",
-     "new": true
-    },
-    {
-     "title": "United States set to lose measles-free status this week - Baltimore Sun",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMnRQRGRWUC1Tb2lRdXJrNU1KeVBJTWdIVkhzY2NTTWNDLWVHaHZlNGpYa0M4Yk9zT1NId2xOWVF5MmZiTEpUSXhLY043d3N0bVhIbHkzREFpRmpLc3lUc3ZHbFNja2N4d3ptZE1hTkM1VklXQXUtdEdoaC02Q2c5czZpaTRNY3JU?oc=5",
-     "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-     "source": "Baltimore Sun",
+     "title": "Measles exposure reported at a Montessori School in Oxon Hill - WUSA9",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdFVwMUdwcmE5U2ZiUTBRNEJHWGQ1ckJsV0VCVF8wdVRGcEFXX2E4aTVRZnFTcFBQcUZzT0Z2UkZvcnIyaFRsS0JHZ0FkQW54bERaNUJORkowY1RoMFp6LURMRDhNN1JNbFZNWHdtR1VoNzAxWFlwMzdYY284NVU5Y29EdlliQ1FDNkZQa1lVY2cyS1FBa0o0VlE4bGtmVEpNcVhkNHVWYTRVX0dxZGNUTw?oc=5",
+     "published": "Fri, 21 Mar 2025 07:00:00 GMT",
+     "source": "WUSA9",
      "new": false
     },
     {
@@ -99,9 +43,37 @@
      "new": false
     },
     {
-     "title": "Child\u2019s death marks Virginia\u2019s first measles-related fatality of 2026 - FOX 5 DC",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcnZUM05LOFotYi0tSGI3c1FvcURmQUZxREpsSWlZNkhzSVZYVy1rN3hrOGRmN2I3c3ROWWlUa0F6b1hQVnRnQThITVVhSVIzQkFKODZ6SnhmS2pGWm16YUFTcHl5dlhwM2JVMFk5eFctUkRoMzA1VGJFdnhKXzJDVHBPNk02UQ?oc=5",
-     "published": "Fri, 20 Nov 2026 21:36:12 GMT",
+     "title": "Confirmed case of measles reported at John Hanson Montessori in Prince George\u2019s County - FOX 5 DC",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOckhPRUp1VU1aLTV3UkRCRnRzMUVhbmxpMDdFZzhzSUp0cW5rdUlGMmdfY1lYRGJQZkRPeEJzSzhTSTc1SGZ6alc2cS0zNjBVWTlhcWFlWF82NFdlZGhqRnhNX0tBUTlMVTNPS1lfUUE5emxsLUljMnBndVhRYjJqMlpGeHRQSUZEN3p5UGM0MC1qb195dDhYc05ETDhzdnhEbl93U2Z4aw?oc=5",
+     "published": "Fri, 21 Mar 2025 07:00:00 GMT",
+     "source": "FOX 5 DC",
+     "new": false
+    },
+    {
+     "title": "Maryland reports 27 measles cases since July 15, all among unvaccinated residents - WJLA",
+     "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPbjVPRVFET09hRFlCS0lILXhGLUJNbkdtdTA3SDdBcWdtSWgzNER0YUFmcEdUZVFvOVVWN19XOHZRSmVfRS1laFpUXzNkUVlFM0JEdUgwM0REODVkZHgwWWNOWnFaREpfS0dVRHJGb3hyMFR3b01OdUFwOF9SR2RJNm5qdlY0Q0ZuVm52bGhMT2FKSnNScFJqbjhYaDhTa1lRNUlYVFRSM2k1RlVTSTFNZDIwN1oya1BJU1JsdW80VmFBTTRiMF9HZUZjM0o0UmRrUVBOS1lLLUVGZFVjb2dORnNMbE9PUm41VWlualBnY3BnbGs5UURtNjBRODhUSGFpY0dQbVRfV1E2STBXM2ZGeHRQMm4xMUYzZk54Q1kyRUxxNHJfT2p5YXVFZ2xZVVpqV1JHem9nelFKd1g4SFpyRzNVV0JJVTM2QmRVa1BvRGRmNlZhTGpQaXgxN2xlM3NFT1ExVGlEUGxtZ1pQOTlIT3l3UlRyOVU5Ry1sdW9UOHhFSE9wVW1DcmltaHN2c1Qt?oc=5",
+     "published": "Mon, 24 Aug 2026 07:00:00 GMT",
+     "source": "WJLA",
+     "new": false
+    },
+    {
+     "title": "2 measles cases confirmed in Prince George's County, after traveling abroad - WUSA9",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZkVud1JjNFI3amptTjdDa2xwaVlaZThVb0VuX2ljLTV5ZWJtdjd3U1NHV3h4LWVxRFlYRTUtS0tZSWdPdjY0ejNpanpub0h3MWctQ2FNWlZtWGtybmtybElVLWxYcDg3R04xb0Y5RGRWYVVKTXRhRDhLdnNUcXNvU1hjazF3OG9CZXhUejMxaUtUSlNRalBLU1JTcDIxcHd5NFRQZ3l6alVsek9zdVVjcl9lY1U3cGswRUxGLWQxU1J6TFcwNmdiS0MwUVFhY2d0eTc1TnR2UWtMUmM?oc=5",
+     "published": "Thu, 20 Mar 2025 07:00:00 GMT",
+     "source": "WUSA9",
+     "new": false
+    },
+    {
+     "title": "MDH: St. Mary's; Two other Counties declare Measles Outbreak - - - SoMD Chronicle",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSkk0dGJFdWUzS2NuM0NwWmU1NWIxeEM5MUptTFBlMXdFX2lNemZYaUxISXpORUlBb1BBZHhFZmdMMlZjcUZPM0hTcVhBTFJTWXVsV1dZa3B1UFpqakdQUHpqa25uVkdPc1libWkwNFBaOEpLc0ktMDI0djhwN09OYVVTSjNGQzNGc0xxMG5BYWVxa3ZkcEo4ejVGSE5XS1dNZ1p2NElPb3JFQQ?oc=5",
+     "published": "Mon, 24 Aug 2026 07:00:00 GMT",
+     "source": "- SoMD Chronicle",
+     "new": false
+    },
+    {
+     "title": "Measles surge hits new milestone as US cases surpass last year's total - FOX 5 DC",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTm5Nd0J2dThnOWtlb3J0VHh4S2hYNFUxeDhSbklaaU5sYVZCaVhUODlHdnhBYXZXM1FGMHNZTUw0VFh4X2s5TjYwNml5UkhrdW9WRlhjdEozSGg2T0diYi1VMzhncHVfYm9PYkxsVGtqaFRXOVNTSVRrU2VDU0J0SVh1cnRsWDh6RWw1Q21GR2h3cjhJYXFqWk13?oc=5",
+     "published": "Fri, 24 Jul 2026 07:00:00 GMT",
      "source": "FOX 5 DC",
      "new": false
     }
@@ -141,9 +113,16 @@
      "new": false
     },
     {
-     "title": "Yavapai County confirms measles case in Prescott area - KNAU",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRm9VUF9CTmxfaklJOTlqREFtcVdmWHdHMnRHbDdzZGRyb2xqLWNCOGN4dU1xNzNBUDUwa2J5ZXpOWnBVa0hZWU0weWVIREw5U2dOd3J3RHIwd2pWX1BiTnkwN3BXbXhQOGwzTUZoaktmSG8yVmRKa1JGUFlsSDd0ZE9WTEVkNDEzUHdna2xkUnc4d2JZYmVBS3c4S2NnNnRzNzRSTFpTTGlpTFE?oc=5",
+     "title": "Measles case reported in Yavapai County; virus detected at Sedona wastewater plant - AZ Family",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDZJYU1nVVpYWTN1RjhjeWQtUHVhdkxRUk0wNGtBSlpGaFZWZWpTN2M4VjYwRUV1SUs5LVFxMXpNTzNFOThMMmlLVmdGckREeE9uQVYta2pNZHVmc3MxMHR3aFBteUp5dDh4TTRBcFI1bkMyRE9nUjgzSGpoYVh2Umdfd0xvdkM0bG9HLUFmdjRhUnhISzF3RGpqSjZwUmRTTlBwblJzb2c4dWVaQVZWbmhR0gHGAUFVX3lxTE0waWhscHFNNFhfUFYzZnhfNVNUazU1bnB2OU1qYnhId2c3bVdmNVFwZGstVUNhS2FyTmkwZ2owa1lBWkVyRUpJVzdCdE53aDdHbkJ3WlpMc1lHTERFWUYtZEZmSEwwSXRaRWdTRmVLZFNmbXNZUm1FZklxZHlnTDRqdFl3UlBKYWJ3akFoVXdsdEdUOXlJOGdzT2VmUWhQMnRxcm5nUTc1R3pTUkVWb1BQUlU1UGt4SEhkNTlFTDR5X2d6bl9NQQ?oc=5",
      "published": "Thu, 16 Jul 2026 07:00:00 GMT",
+     "source": "AZ Family",
+     "new": false
+    },
+    {
+     "title": "Measles virus detected in Sedona wastewater samples - KNAU",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOFJUOUVBQ3lVQmtsakJSOTZLOEVSaTRzWk0xRTBZaHR4Qkg0ek4yR3N6YXNjZU1kcl9memRxYnBUT2loRW5VelVSd3plYWJXQ3UxV1NXcVhFQmVLNUtrenNwQ2EzOEx0TEVoZDNxSjZJZzVXMGhTUHJSeDlpY2NSdzVKWnVTYlUwQkgyWEhySHllQnVpa0tDVXJ5N2hKQWpDeUVsaDFSb2s?oc=5",
+     "published": "Tue, 14 Jul 2026 07:00:00 GMT",
      "source": "KNAU",
      "new": false
     },
@@ -162,17 +141,17 @@
      "new": false
     },
     {
-     "title": "New measles case reported in Yavapai County; virus detected at wastewater plant - AZ Family",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUEh3UXVodDNTZTE2czdYcHhIeTFoOHFKWW9oYVYxWXpNaF8xVENTYlQ0ang5QlJFZmp1eWxSdXFvaTRLeExSaXotSTZEZXJyTE8tOVU5ZEZaaXB4SVRkdTItRDY2NlBCcjE2LUxYdGhtVWxhMXNHN3VkX3dsRlZRdjM2YzZfY2liUEVnSjZjcm4tY0xvWDB6S0RtVmtNTnhVN3BqMVdqNGd4TFQwdHg4aEswa000Zw?oc=5",
-     "published": "Thu, 16 Jul 2026 07:00:00 GMT",
-     "source": "AZ Family",
-     "new": false
-    },
-    {
      "title": "Measles continues to spread in Arizona. Confirmed cases increased in June - KJZZ",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlFUdHRrVlU5UVFzQllsclppeVVCRzZySU9HOVdPWXRtdkpkWGNFMmVfZ1FubEVic1JrQmMxcjZ5Q25JTkxSN1RyREtacHRPRnFTY3ZjcTJfaXV0a1VHSkNwYTVjQ2ROUzdrbUkwMHNoQUlfVEpIelNTZmZ4WVc1WXZpNVFZc21iT0FMQldpUV9adUFfLWlZYUx5NWdaMEZ5dHd1emowcFhjZ2lqNDg5MnF3?oc=5",
      "published": "Wed, 15 Jul 2026 07:00:00 GMT",
      "source": "KJZZ",
+     "new": false
+    },
+    {
+     "title": "New measles case reported in Yavapai County; virus detected at wastewater plant - KOLD",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUkJlbU02bVA1SzRtRFJGVl9JdGN2TUJnTVhmVVpqakhvbWtGdDBfSHhlSjJWZFBqQUJLMUpyMzNDQUZBUTgwU0Y5dG8yY28tWUJyR1BtVEhWVzZiZ2lGTllLcXY5UXRKUk9iTHV2WVlKWjNJXzRfUmN3QUFsSUw1azI5bUptNkNpamZKRm52bXhmdzEwOWp6em16NFBGTlFsaFpTQ2FPRWw0SVJYaU1vaQ?oc=5",
+     "published": "Thu, 16 Jul 2026 07:00:00 GMT",
+     "source": "KOLD",
      "new": false
     },
     {
@@ -183,13 +162,6 @@
      "new": false
     },
     {
-     "title": "Mesa youth basketball is sight of latest measles exposure - KTAR News 92.3 FM",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BNDhHcXRIaDFQQXNqdFI2V053c201el84SUNLel9FU3R2N0dLNGx6OW0zRVpRNmllMHh6NEZocGxfZUlfZV9xXzRjUTJzX2FUT0pHb0loQzQyWldYOVVSQjlQZmo2eG1pTXNHQ3dKaw?oc=5",
-     "published": "Thu, 16 Apr 2026 07:00:00 GMT",
-     "source": "KTAR News 92.3 FM",
-     "new": false
-    },
-    {
      "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kU2puTzAxZ3ktbE1vNzU0RU9xZTlMYzIyb3JRaENuSnJJdnllQUJDeWs3TElwZmJmYU84dkFsc1ZKaEw0N2dTUHFVSlktVE91ejM0TG10YkRVellCcXo2X3VR?oc=5",
      "published": "Wed, 25 Nov 2026 08:00:00 GMT",
@@ -197,24 +169,24 @@
      "new": false
     },
     {
-     "title": "Arizona hasn't confirmed any measles cases in more than a month - KJZZ",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeV9QUWdLSDlsM0Jpa1lpRzF5VmU2SjRhTWhfODZTQmJaNl8yem5FTG5iYnM1eVYwdF9MNWYzcnJ4SVpxVU1YcThwRXZPNWJHZWM2UDB1VnBaeXduenBGNkdvTk4xV3dodVp1ZTlPR19GcnZvdnpSZEZmVFZjZU1FWHNjbW8yN0NJNEtCR0tiZkltRURqTmxOd2I1SlRSZ3I1R1BxNA?oc=5",
-     "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-     "source": "KJZZ",
-     "new": false
-    },
-    {
-     "title": "First measles death in 30+ years reported in this state - AZ Family",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLWIyX3VIOUxiNFN1dmxwbGRNeXoyN2QteHNQU2RTM0JUd1puRVdFVTVYRWMzTGJ3LWpSajJLekYteEV2c3BXUXJLMDQ3TEs1UEpFWUdXdmw1MFhDM3VQbndyYXpyTXJUYzZmWjVmMjV5c3B6dFoxTHlTOVdxMEFub2tXUGZ6QnBXWE52dmZn0gGiAUFVX3lxTFB4U0NUY1dfTFNOWjBtSWdhem0yOTNzZFhuQjJub2F6aUdWQnZEeGpxaWZ5cU8wc19UY0VLQ0RKSmJGaTVUcExwZkpVRUUxZzNjejZNNjJNOFdRTWd2bHpnQ2dSYlZwSFU1RFFHNDB0VFJld3Q1cUtVTUMtZEdPUzNBdmJvXzRpS0UtcElXaGg4LTR0aGU3bzA2bXdDSHhZOV9pdw?oc=5",
-     "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+     "title": "US reportedly loses measles elimination status after Maricopa County cases hit 30-year high - AZ Family",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX1h4RktFVDU0RngyeC05T1hXYmRTdldPTXhDOUhjOW94M05ZZEtDcUVjc3lWZ0FuZkZOMkpCbG5OMHBIMkpzNXZObWYxaEhMLVlQR2UxdW11M2xBMEg3UjFZYW44dlhoUTB1c1MwRU84VmQ2QlN4RGZRckdvLUU0Ym05aDVyMWNxYmh4MVZoaGwyTHRmYXJRZU1SY0psRTBZT3h5Y1JLTDAtZ3lrTlVIOEVJX3VxUjJ5WTVVT2lOQQ?oc=5",
+     "published": "Sun, 15 Nov 2026 08:00:00 GMT",
      "source": "AZ Family",
-     "new": true
+     "new": false
     },
     {
      "title": "Multiple Public Exposures to Measles Identified in Maricopa County - Maricopa County (.gov)",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLeTc1UUdLVGtwOHhEQmJzaTBfRnc3ZzIyM1phZ2ttSllhM3RvejF3UXhmT3UzeG9tV0RkN19KWjBQUVlGbjVZVVhpX1J2R0lBOFBwN2VrY0hmTUlEVll5eGF3?oc=5",
      "published": "Tue, 21 Jul 2026 22:44:19 GMT",
      "source": "Maricopa County (.gov)",
+     "new": false
+    },
+    {
+     "title": "As U.S. loses measles elimination status, vaccination rates in Arizona continue to fall - KJZZ",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTWdPWDNHRGctcXF0cU1Ic2tEZkgtb3JNeTVtOFFDR19ES1RMeHFlZFFkUU12YXJHdkhqYWVOcjAwZjFqbk43a0RhVEFHNGVvOVg3a05PMmozdHJpQTBKcmxXVTkyM1hWYzB1eVM1TVpaWkRLOEY2b0t2eExGMFhZVlhfMWxfeWhndkFmM2o5ZWxqckFOY2FnM2lXeXMzYUg0WWRBYUIxTXRVSVQycjU0M1NnWU1UeEdkUGw0OXRZdnM3Tjg?oc=5",
+     "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+     "source": "KJZZ",
      "new": false
     }
    ]
