@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T21:01:37+00:00",
+ "generated_at": "2026-12-01T03:20:42+00:00",
  "cdc": null,
  "regions": [
   {
@@ -22,17 +22,59 @@
    ],
    "news": [
     {
-     "title": "New measles cases confirmed in 2 Prince George's County residents who traveled internationally - WBAL-TV",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMEh2VFpiV0lCUmtRLUxDRkdXWXdDS3lPQmJMU3oyZlc2TURqUjQ4dmdYTFV4bGd6TTlvNDFEcjNoY1k3MDMyWXVFZ3VLeDJ1R1VqdW9DMG1SM2VkN1pnU3dIUWQ3SkZ6bUoxQk9uR0o1cFUyakkwemozR0JZOHBtNFlzdTJOQWQ4WVktdFFxSHBkc0FiWHRORUNmVkRQZnlMZnMw?oc=5",
-     "published": "Fri, 21 Mar 2025 07:00:00 GMT",
+     "title": "Vaccinated Maryland adult reports a rare breakthrough case of measles - The Baltimore Banner",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdmJrVElMd3Mxc0xLOHJlS0t6ZTBCXzZ1V0s4MFpkRFgxX3BFX1EyeVRmN0FPZ0o4UmNDc0wwb0NDNzlfT1ZtX1haXzdsMk5GWnZkSjI5ZFRsTk9HOUNHRVVoc3l3OGNxelhId0ZNNC1BcTlsN0VlMTl2NWNyWHo0NnJWbjh6THdlbUxUZWNEQWVUQWdpamppdE9nbk9saThPSmU3d0dvSy15MFk?oc=5",
+     "published": "Mon, 30 Nov 2026 23:30:00 GMT",
+     "source": "The Baltimore Banner",
+     "new": true
+    },
+    {
+     "title": "Baltimore City confirms 3 measles cases after exposure alert - WBAL-TV",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRS03Ty16dVhSVTJWeWhWazA3aUhqR0txejktbDh2c0NRTGo1aklmZGF5SHpXWVdheVlxTk4wNHozTndjLVVoZTVxOHpHaEZKZWFRcjYyZHpBWTY0eUExd0RtbGZ5OU1TejRkZC1URTZ5Y2RiYl9qaUpXbzhSWEdUNmw2VnBpNFlWd3hvNGswYmZKVWNMcGJMdmRB?oc=5",
+     "published": "Tue, 01 Dec 2026 01:21:00 GMT",
      "source": "WBAL-TV",
+     "new": true
+    },
+    {
+     "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kU2puTzAxZ3ktbE1vNzU0RU9xZTlMYzIyb3JRaENuSnJJdnllQUJDeWs3TElwZmJmYU84dkFsc1ZKaEw0N2dTUHFVSlktVE91ejM0TG10YkRVellCcXo2X3VR?oc=5",
+     "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+     "source": "Centers for Disease Control and Prevention | CDC (.gov)",
      "new": false
     },
     {
-     "title": "Measles exposure reported at a Montessori School in Oxon Hill - WUSA9",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdFVwMUdwcmE5U2ZiUTBRNEJHWGQ1ckJsV0VCVF8wdVRGcEFXX2E4aTVRZnFTcFBQcUZzT0Z2UkZvcnIyaFRsS0JHZ0FkQW54bERaNUJORkowY1RoMFp6LURMRDhNN1JNbFZNWHdtR1VoNzAxWFlwMzdYY284NVU5Y29EdlliQ1FDNkZQa1lVY2cyS1FBa0o0VlE4bGtmVEpNcVhkNHVWYTRVX0dxZGNUTw?oc=5",
-     "published": "Fri, 21 Mar 2025 07:00:00 GMT",
-     "source": "WUSA9",
+     "title": "Maryland confirms 3 measles cases in Baltimore City as outbreak status expands statewide - WBFF",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdkdxTm9FRUNvU1Atc1NuYVpiRU92NHJCZ0w1c3FsUVJHMHhFSzJzc05xanh2R2dZZDlLV2p6aUxBb1R6amR6SWk2Y3U0SS1YQVVjU2dObjRFM1EwQzBoYlZwT3lLLTBwNFlQTS0temdWOU5BeGRNNFViSk9hZkZ4RmgzZjREVXYzTDRJWTZVTVhnT25mQ0F4SlFUY2dpeWRoN0lPTko2M3htNXlCMnFHT3A5WG1YMUhWUzloZl9lSTdFM29QMVp3eVo4REtmZG9uTVJxbHBuMXZ6XzBJ?oc=5",
+     "published": "Tue, 01 Dec 2026 02:19:24 GMT",
+     "source": "WBFF",
+     "new": true
+    },
+    {
+     "title": "Maryland confirms 3 measles cases in Baltimore - Baltimore Sun",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS2VPUWRMU2JoSnJTZXl0UFFWWXBDc3VraDQxY1AwY0xobDNNXzFLVFhCRmNtemZ2eXlKUXpUVWJ6LXFvUkVGQ1RDS3p2RUtyZUhRVkpFbGE0ai0zWHIzRHZINlRfdDZ4SkQzQ1Z3ZHpiZFJJZ1lKdzlHT1FxQjZSU05EeEkxV3NrazhrMGJ5Z1E?oc=5",
+     "published": "Tue, 01 Dec 2026 01:59:40 GMT",
+     "source": "Baltimore Sun",
+     "new": true
+    },
+    {
+     "title": "3 cases of measles confirmed in Baltimore City residents, bringing total 2026 cases to 72 - WMAR 2 News Baltimore",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSVhBQTJHSW4zSGJNR2lnRlNoU0k4aVNkVXp3NzJFNW1oaVJvdjZyUWwtSlFYMFRLWU9lRGdJLXJvaVJ6SFJKYVo3MHc3QndWbVNhZXBrSFRzZU0zcjhyVndLdHNZUFBaUGtuVFRvcVFBczJyb0plUS1FcW9YbkVELWRQeVRYMXJZN0thY2M3Z3NqTlBWRHVvUkF5Z1pEeXlSU25BVEhpQmJ0MUMwMGlwN2ZzZjk1T291SENZS1lOSktkU0VFbFJzQ1RZazQtSXJHRFpWNzZGdlk?oc=5",
+     "published": "Mon, 30 Nov 2026 12:06:42 GMT",
+     "source": "WMAR 2 News Baltimore",
+     "new": true
+    },
+    {
+     "title": "Measles is back in MD. Here's how to protect your kids - Maryland Daily Record",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ09HcU5XdURMVFNMTlV5RjlLanExY2ExOWM3WnI4ek5kRkdKelhCQ1E4TXo1c19aSGdNRWNDNUFYZDVQTElkMmhtRmtqcDRhZ3hka1FjZW1sVE9wRWdYSHUyWkJxUzNXemFERnpJUnpTZnJwd1BocTg2WEpOVzBzZGR1ZXN5bDgzc1RSVkZpaHI4dEda?oc=5",
+     "published": "Fri, 18 Sep 2026 07:00:00 GMT",
+     "source": "Maryland Daily Record",
+     "new": false
+    },
+    {
+     "title": "Maryland warns of possible measles exposure at three Ocean City locations - Maryland Matters",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUGs4clZnVGNJQ2xCcVg5QkRON0VQNjBKYnN1QUZ0elZRQk01bjNhZFA1SDJnYVQ5azN0UVNaSmFkbkpOUFFGWDRXZGFaV1VRUGZZQVpPWVZSclhPcXI1d2syR01aTWZ6Y0prbkdXaXVURzlCQk8xQ2tBbWVqbm1vTWp0QmxzeWU3azRodVJrN2lJVktZV3IyMUQydHN0OXhtLWxnY0U2eERVNEFEQzhiZk5vWQ?oc=5",
+     "published": "Thu, 17 Sep 2026 07:00:00 GMT",
+     "source": "Maryland Matters",
      "new": false
     },
     {
@@ -43,31 +85,10 @@
      "new": false
     },
     {
-     "title": "Confirmed case of measles reported at John Hanson Montessori in Prince George\u2019s County - FOX 5 DC",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOckhPRUp1VU1aLTV3UkRCRnRzMUVhbmxpMDdFZzhzSUp0cW5rdUlGMmdfY1lYRGJQZkRPeEJzSzhTSTc1SGZ6alc2cS0zNjBVWTlhcWFlWF82NFdlZGhqRnhNX0tBUTlMVTNPS1lfUUE5emxsLUljMnBndVhRYjJqMlpGeHRQSUZEN3p5UGM0MC1qb195dDhYc05ETDhzdnhEbl93U2Z4aw?oc=5",
-     "published": "Fri, 21 Mar 2025 07:00:00 GMT",
+     "title": "US loses measles elimination status amid record cases - FOX 5 DC",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fTXdvTklsMlNqc2tQV3J4Y0tMeXlkTUNuNVZGdEVOcDMzaVVEQ1VJOEp6eXk0eEwtem5SdFFpY3dFMkFRRTR3aVZUWlRiVXFjYUR5R3VXSy1MR1dTeFHSAWNBVV95cUxQUnY1U2lTUlk2YW81SmxQLTJLb3J3VGg4UHNWNm5ySTZLd2pROTEwSW1zLUFjRVAyQjBxa1NPNUZMUUl0b29qZ3JqSHROc25oZ214R3ZfTUNlMk1valg4enY0VFE?oc=5",
+     "published": "Tue, 17 Nov 2026 08:00:00 GMT",
      "source": "FOX 5 DC",
-     "new": false
-    },
-    {
-     "title": "Maryland reports 27 measles cases since July 15, all among unvaccinated residents - WJLA",
-     "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPbjVPRVFET09hRFlCS0lILXhGLUJNbkdtdTA3SDdBcWdtSWgzNER0YUFmcEdUZVFvOVVWN19XOHZRSmVfRS1laFpUXzNkUVlFM0JEdUgwM0REODVkZHgwWWNOWnFaREpfS0dVRHJGb3hyMFR3b01OdUFwOF9SR2RJNm5qdlY0Q0ZuVm52bGhMT2FKSnNScFJqbjhYaDhTa1lRNUlYVFRSM2k1RlVTSTFNZDIwN1oya1BJU1JsdW80VmFBTTRiMF9HZUZjM0o0UmRrUVBOS1lLLUVGZFVjb2dORnNMbE9PUm41VWlualBnY3BnbGs5UURtNjBRODhUSGFpY0dQbVRfV1E2STBXM2ZGeHRQMm4xMUYzZk54Q1kyRUxxNHJfT2p5YXVFZ2xZVVpqV1JHem9nelFKd1g4SFpyRzNVV0JJVTM2QmRVa1BvRGRmNlZhTGpQaXgxN2xlM3NFT1ExVGlEUGxtZ1pQOTlIT3l3UlRyOVU5Ry1sdW9UOHhFSE9wVW1DcmltaHN2c1Qt?oc=5",
-     "published": "Mon, 24 Aug 2026 07:00:00 GMT",
-     "source": "WJLA",
-     "new": false
-    },
-    {
-     "title": "2 measles cases confirmed in Prince George's County, after traveling abroad - WUSA9",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZkVud1JjNFI3amptTjdDa2xwaVlaZThVb0VuX2ljLTV5ZWJtdjd3U1NHV3h4LWVxRFlYRTUtS0tZSWdPdjY0ejNpanpub0h3MWctQ2FNWlZtWGtybmtybElVLWxYcDg3R04xb0Y5RGRWYVVKTXRhRDhLdnNUcXNvU1hjazF3OG9CZXhUejMxaUtUSlNRalBLU1JTcDIxcHd5NFRQZ3l6alVsek9zdVVjcl9lY1U3cGswRUxGLWQxU1J6TFcwNmdiS0MwUVFhY2d0eTc1TnR2UWtMUmM?oc=5",
-     "published": "Thu, 20 Mar 2025 07:00:00 GMT",
-     "source": "WUSA9",
-     "new": false
-    },
-    {
-     "title": "MDH: St. Mary's; Two other Counties declare Measles Outbreak - - - SoMD Chronicle",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSkk0dGJFdWUzS2NuM0NwWmU1NWIxeEM5MUptTFBlMXdFX2lNemZYaUxISXpORUlBb1BBZHhFZmdMMlZjcUZPM0hTcVhBTFJTWXVsV1dZa3B1UFpqakdQUHpqa25uVkdPc1libWkwNFBaOEpLc0ktMDI0djhwN09OYVVTSjNGQzNGc0xxMG5BYWVxa3ZkcEo4ejVGSE5XS1dNZ1p2NElPb3JFQQ?oc=5",
-     "published": "Mon, 24 Aug 2026 07:00:00 GMT",
-     "source": "- SoMD Chronicle",
      "new": false
     },
     {
@@ -75,6 +96,13 @@
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTm5Nd0J2dThnOWtlb3J0VHh4S2hYNFUxeDhSbklaaU5sYVZCaVhUODlHdnhBYXZXM1FGMHNZTUw0VFh4X2s5TjYwNml5UkhrdW9WRlhjdEozSGg2T0diYi1VMzhncHVfYm9PYkxsVGtqaFRXOVNTSVRrU2VDU0J0SVh1cnRsWDh6RWw1Q21GR2h3cjhJYXFqWk13?oc=5",
      "published": "Fri, 24 Jul 2026 07:00:00 GMT",
      "source": "FOX 5 DC",
+     "new": false
+    },
+    {
+     "title": "New measles cases confirmed in 2 Prince George's County residents who traveled internationally - WBAL-TV",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMEh2VFpiV0lCUmtRLUxDRkdXWXdDS3lPQmJMU3oyZlc2TURqUjQ4dmdYTFV4bGd6TTlvNDFEcjNoY1k3MDMyWXVFZ3VLeDJ1R1VqdW9DMG1SM2VkN1pnU3dIUWQ3SkZ6bUoxQk9uR0o1cFUyakkwemozR0JZOHBtNFlzdTJOQWQ4WVktdFFxSHBkc0FiWHRORUNmVkRQZnlMZnMw?oc=5",
+     "published": "Fri, 21 Mar 2025 07:00:00 GMT",
+     "source": "WBAL-TV",
      "new": false
     }
    ]
@@ -176,17 +204,17 @@
      "new": false
     },
     {
-     "title": "Multiple Public Exposures to Measles Identified in Maricopa County - Maricopa County (.gov)",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLeTc1UUdLVGtwOHhEQmJzaTBfRnc3ZzIyM1phZ2ttSllhM3RvejF3UXhmT3UzeG9tV0RkN19KWjBQUVlGbjVZVVhpX1J2R0lBOFBwN2VrY0hmTUlEVll5eGF3?oc=5",
-     "published": "Tue, 21 Jul 2026 22:44:19 GMT",
-     "source": "Maricopa County (.gov)",
-     "new": false
-    },
-    {
      "title": "As U.S. loses measles elimination status, vaccination rates in Arizona continue to fall - KJZZ",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTWdPWDNHRGctcXF0cU1Ic2tEZkgtb3JNeTVtOFFDR19ES1RMeHFlZFFkUU12YXJHdkhqYWVOcjAwZjFqbk43a0RhVEFHNGVvOVg3a05PMmozdHJpQTBKcmxXVTkyM1hWYzB1eVM1TVpaWkRLOEY2b0t2eExGMFhZVlhfMWxfeWhndkFmM2o5ZWxqckFOY2FnM2lXeXMzYUg0WWRBYUIxTXRVSVQycjU0M1NnWU1UeEdkUGw0OXRZdnM3Tjg?oc=5",
      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
      "source": "KJZZ",
+     "new": false
+    },
+    {
+     "title": "Measles are officially back: Arizona shoulders part of the blame - Phoenix New Times",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sMmNaeWtoSGlITExTLTh3a0Q5WC1hVTloS1lTakRqSFBhS2ZYdmlTeHREYjdrNDJnRzk1aWlqcGtMSXZHWUYyTUozSlcxVnZlTlhWRk1hYmE2RHl5VjctV09SOUpXX25RclVTMElJbUtkMzYxY244XzlSS2Mwanc?oc=5",
+     "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+     "source": "Phoenix New Times",
      "new": false
     }
    ]
