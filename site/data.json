@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T15:23:35+00:00",
+ "generated_at": "2026-12-04T21:15:59+00:00",
  "cdc": null,
  "regions": [
   {
@@ -9,18 +9,111 @@
      "name": "MDH measles page",
      "url": "https://health.maryland.gov/phpa/OIDEOR/IMMUN/pages/measles.aspx",
      "ok": true,
-     "changed": false,
-     "new_lines": []
+     "changed": true,
+     "new_lines": [
+      "Cases of Measles in Maryland, as of December 3, 2026",
+      "Jurisdictions in Active Outbreak Status, as of December 3, 2026",
+      "Maryland Department of Health confirms three measles cases in Baltimore City residents (November 30, 2026)\u200b\u200b"
+     ]
     },
     {
      "name": "MDH measles hub",
      "url": "https://health.maryland.gov/measles/Pages/default.aspx",
      "ok": true,
-     "changed": false,
-     "new_lines": []
+     "changed": true,
+     "new_lines": [
+      "Cases of Measles in Maryland, as of December 3, 2026",
+      "Jurisdictions in Active Outbreak Status, as of December 3, 2026",
+      "Maryland Department of Health confirms three measles cases in Baltimore City residents (November 30, 2026)\u200b\u200b"
+     ]
     }
    ],
-   "news": []
+   "news": [
+    {
+     "title": "Were you in these six places? Maryland officials worry about measles spread. - The Washington Post",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2NST0VyeXZJQ0QwQ1NrSThtdTNQSGZYOHlqc2o5VXJ4WkthUDhOX1l2d3docTVSbzB1NllHWVR3M0pzWjA5U0w5YjZyVHU0RUZKd3lUc2xkVGh2S3BBOEQwRktuaHFyemlsUEVUdUVEanh4VE9wS3hLeHhDOGVHd1J2bWhNY3RGclB6empLcWVYdFk5Uy0yMG1YRWtxTHZOelpZaVJ0bw?oc=5",
+     "published": "Wed, 02 Dec 2026 06:19:52 GMT",
+     "source": "The Washington Post",
+     "new": false
+    },
+    {
+     "title": "Maryland: Three measles cases reported in Baltimore - Outbreak News Today",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRU00TFFMbjlaTnp0TTAwRXc0MnhuUHlCbVdBdVJlelY3Qjl3UUw5MUZfWFRaYjcxQ3VOVEVueDZIS1ItN195Vy14VVdZeHRkNG9GdUdrV1BHcGdBd2VmNE0ta1RwNjZGZnJDM0lEbjZORjVpdlp0YXB0THhNMVZ5c3MyaTg?oc=5",
+     "published": "Tue, 01 Dec 2026 19:53:03 GMT",
+     "source": "Outbreak News Today",
+     "new": true
+    },
+    {
+     "title": "Baltimore City confirms 3 measles cases after exposure alert - WBAL-TV",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRS03Ty16dVhSVTJWeWhWazA3aUhqR0txejktbDh2c0NRTGo1aklmZGF5SHpXWVdheVlxTk4wNHozTndjLVVoZTVxOHpHaEZKZWFRcjYyZHpBWTY0eUExd0RtbGZ5OU1TejRkZC1URTZ5Y2RiYl9qaUpXbzhSWEdUNmw2VnBpNFlWd3hvNGswYmZKVWNMcGJMdmRB?oc=5",
+     "published": "Tue, 01 Dec 2026 01:21:00 GMT",
+     "source": "WBAL-TV",
+     "new": false
+    },
+    {
+     "title": "Maryland Health Department confirms 3 measles cases in Baltimore City - WUSA9",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWGh4SkZsNVdXYmItcU9kREliYzlKSlV1bnJwSk9yZUE4SFlOT0l1UHF1Zlpfb3VTRGFFQk5pc1VKNEFxUVNQWDV0MXdhYWFIQnYzcmtZUUhRLU1teDl2anNVS1VyNzlkdVAwVG1fNDFMZmN3WHM3TFFhSGs4bmpNcUhRZmtkLXB3LWdyaWdMV2VBVk5EN0QyVVk4WmEzY09EUXpkdmIya0ZVTzM4bmpfVVliU251d0QwSVRqbndBa1RwU1ZZVzBlMXBCaVVvYnllUzQ1LXdvNk9aRDZfWnVUSTdR?oc=5",
+     "published": "Tue, 01 Dec 2026 03:46:00 GMT",
+     "source": "WUSA9",
+     "new": false
+    },
+    {
+     "title": "Maryland confirms 3 measles cases in Baltimore City as outbreak status expands statewide - WBFF",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdkdxTm9FRUNvU1Atc1NuYVpiRU92NHJCZ0w1c3FsUVJHMHhFSzJzc05xanh2R2dZZDlLV2p6aUxBb1R6amR6SWk2Y3U0SS1YQVVjU2dObjRFM1EwQzBoYlZwT3lLLTBwNFlQTS0temdWOU5BeGRNNFViSk9hZkZ4RmgzZjREVXYzTDRJWTZVTVhnT25mQ0F4SlFUY2dpeWRoN0lPTko2M3htNXlCMnFHT3A5WG1YMUhWUzloZl9lSTdFM29QMVp3eVo4REtmZG9uTVJxbHBuMXZ6XzBJ?oc=5",
+     "published": "Tue, 01 Dec 2026 07:42:25 GMT",
+     "source": "WBFF",
+     "new": false
+    },
+    {
+     "title": "MD health officials worry about measles spread after cases confirmed in Baltimore - Maryland Daily Record",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONk1iSENOVUQycktUbVZmbFZrQmttajBrRzZ6TDF3R3hTUmlkTkczbTdib3ZsWUI5UlZ1TzlsdTJzUUtSX1NXS1NJa3VWRy1vUzkwN2xON1htVXV1ZjFoNS1jMWRyZXBkajFveGU4Vm1YdXkwdlJvQWNYSXlwbjVIaFAzTGJMWk1mSk5IeDRCbHFGNE1vQ2xYekZ3?oc=5",
+     "published": "Tue, 01 Dec 2026 20:02:15 GMT",
+     "source": "Maryland Daily Record",
+     "new": true
+    },
+    {
+     "title": "Rare breakthrough measles case flagged in Baltimore ballroom exposure - The Baltimore Banner",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdmJrVElMd3Mxc0xLOHJlS0t6ZTBCXzZ1V0s4MFpkRFgxX3BFX1EyeVRmN0FPZ0o4UmNDc0wwb0NDNzlfT1ZtX1haXzdsMk5GWnZkSjI5ZFRsTk9HOUNHRVVoc3l3OGNxelhId0ZNNC1BcTlsN0VlMTl2NWNyWHo0NnJWbjh6THdlbUxUZWNEQWVUQWdpamppdE9nbk9saThPSmU3d0dvSy15MFk?oc=5",
+     "published": "Mon, 30 Nov 2026 23:30:00 GMT",
+     "source": "The Baltimore Banner",
+     "new": false
+    },
+    {
+     "title": "Maryland confirms three Baltimore measles cases - CASRAI",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxQmZxZ3JsZWVxM0FyY053cDVsaUc0UHlLVkVLVmNSb3hXR2FMeVoxeEgwdkVROVNlWmpZUjFpdTRPUFZfTGlDeEpIZjZOdXNTMmoyVVEyd2ZuSGpwU0tjVm5KeGtkZWpxQ0pqMjFWVGUxSlZ5U0tzLV9R?oc=5",
+     "published": "Tue, 01 Dec 2026 21:03:38 GMT",
+     "source": "CASRAI",
+     "new": true
+    },
+    {
+     "title": "Maryland confirms 3 measles cases in Baltimore - Baltimore Sun",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS2VPUWRMU2JoSnJTZXl0UFFWWXBDc3VraDQxY1AwY0xobDNNXzFLVFhCRmNtemZ2eXlKUXpUVWJ6LXFvUkVGQ1RDS3p2RUtyZUhRVkpFbGE0ai0zWHIzRHZINlRfdDZ4SkQzQ1Z3ZHpiZFJJZ1lKdzlHT1FxQjZSU05EeEkxV3NrazhrMGJ5Z1E?oc=5",
+     "published": "Tue, 01 Dec 2026 02:00:44 GMT",
+     "source": "Baltimore Sun",
+     "new": false
+    },
+    {
+     "title": "US loses measles elimination status amid record cases - FOX 5 DC",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fTXdvTklsMlNqc2tQV3J4Y0tMeXlkTUNuNVZGdEVOcDMzaVVEQ1VJOEp6eXk0eEwtem5SdFFpY3dFMkFRRTR3aVZUWlRiVXFjYUR5R3VXSy1MR1dTeFHSAWNBVV95cUxQUnY1U2lTUlk2YW81SmxQLTJLb3J3VGg4UHNWNm5ySTZLd2pROTEwSW1zLUFjRVAyQjBxa1NPNUZMUUl0b29qZ3JqSHROc25oZ214R3ZfTUNlMk1valg4enY0VFE?oc=5",
+     "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+     "source": "FOX 5 DC",
+     "new": false
+    },
+    {
+     "title": "Measles outbreak in three counties shows importance of vaccination, officials say - Maryland Matters",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVlhpY2JyQkdOLWhodW9wMXU0Z0tLVGZyQjV0OW1yUnRGRjVqNVl2WExwbkJMTkJRV1JwMXl5NHJZcy1UWlBRallrVXZKVVQzdTQtTGlkRF9JWjl0a1NoZ3J2c3hBbjV4Q0Y3WGZySDhBdkkyeEVWMUNUYUdnNTR5RkswN3dXTGtTZnlaOHRodmtpMVZ3WWVRaVAzb3VSYk1PZXh5Xy1BTGQtR0NyQTZSSHBwM1NGLWNGTEF2Zw?oc=5",
+     "published": "Tue, 25 Aug 2026 07:00:00 GMT",
+     "source": "Maryland Matters",
+     "new": false
+    },
+    {
+     "title": "With measles spreading, do you need a booster shot? - Baltimore Sun",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uT1U0a2w4WGU5Y3dFS2dSeFZlX3QtSER5U2phZm0xZ3VRT194VGlTOHdBcnVfOGk4Z19zSlRDUFo4dk0zOWdDd0pIUzRGLXJuaWdDbHNFdy0tMGV4cjhqS280Z0Y0aFVDZWJQU00tYmJyWENRVzBJaXd3QQ?oc=5",
+     "published": "Wed, 18 Nov 2026 08:00:00 GMT",
+     "source": "Baltimore Sun",
+     "new": true
+    }
+   ]
   },
   {
    "name": "Sedona, AZ (Yavapai / Coconino)",
@@ -47,7 +140,64 @@
      "new_lines": []
     }
    ],
-   "news": []
+   "news": [
+    {
+     "title": "Measles virus detected in wastewater from the Sedona Wastewater Treatment Plant - Coconino.az.gov",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05c3dJeDhlOTdPU21HRVgyUzhrTEpjMlVSTFRHdDJUOEtDSlpzNENpMUprWm5XWGR4d0o4VGcxWVhHYWxoYW9rMlU0WjVIZVJoT18yWUVLZkhBSnU4blo1Wi1wVXlOMUE?oc=5",
+     "published": "Tue, 14 Jul 2026 22:35:20 GMT",
+     "source": "Coconino.az.gov",
+     "new": false
+    },
+    {
+     "title": "Yavapai County confirms measles case in Prescott area - KNAU",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRm9VUF9CTmxfaklJOTlqREFtcVdmWHdHMnRHbDdzZGRyb2xqLWNCOGN4dU1xNzNBUDUwa2J5ZXpOWnBVa0hZWU0weWVIREw5U2dOd3J3RHIwd2pWX1BiTnkwN3BXbXhQOGwzTUZoaktmSG8yVmRKa1JGUFlsSDd0ZE9WTEVkNDEzUHdna2xkUnc4d2JZYmVBS3c4S2NnNnRzNzRSTFpTTGlpTFE?oc=5",
+     "published": "Thu, 16 Jul 2026 07:00:00 GMT",
+     "source": "KNAU",
+     "new": false
+    },
+    {
+     "title": "Measles case reported in Yavapai County; virus detected at Sedona wastewater plant - AZ Family",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDZJYU1nVVpYWTN1RjhjeWQtUHVhdkxRUk0wNGtBSlpGaFZWZWpTN2M4VjYwRUV1SUs5LVFxMXpNTzNFOThMMmlLVmdGckREeE9uQVYta2pNZHVmc3MxMHR3aFBteUp5dDh4TTRBcFI1bkMyRE9nUjgzSGpoYVh2Umdfd0xvdkM0bG9HLUFmdjRhUnhISzF3RGpqSjZwUmRTTlBwblJzb2c4dWVaQVZWbmhR0gHGAUFVX3lxTE0waWhscHFNNFhfUFYzZnhfNVNUazU1bnB2OU1qYnhId2c3bVdmNVFwZGstVUNhS2FyTmkwZ2owa1lBWkVyRUpJVzdCdE53aDdHbkJ3WlpMc1lHTERFWUYtZEZmSEwwSXRaRWdTRmVLZFNmbXNZUm1FZklxZHlnTDRqdFl3UlBKYWJ3akFoVXdsdEdUOXlJOGdzT2VmUWhQMnRxcm5nUTc1R3pTUkVWb1BQUlU1UGt4SEhkNTlFTDR5X2d6bl9NQQ?oc=5",
+     "published": "Thu, 16 Jul 2026 07:00:00 GMT",
+     "source": "AZ Family",
+     "new": false
+    },
+    {
+     "title": "Yavapai County Acts Fast After Measles Case in Prescott - Signals AZ",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcS0xVEk1ZjBEcThxY1FQWVhyNm1ZSWlGN256QmdjYUllUnBEay1kLUlzUEZBQWhDX1dheGNILWZ6bXZpWE5LczdhUkRtS0ZILWpLdi1IODlGOTF0MDhQcy1rOXNXeXhNbHVCNkV1Yks3b0xPeWQwRFh0OXJUeVc3VG1jZnk0anJ1V1ZaYmxQR05teUYzNUE?oc=5",
+     "published": "Sat, 18 Jul 2026 07:00:00 GMT",
+     "source": "Signals AZ",
+     "new": false
+    },
+    {
+     "title": "Measles continues to spread in Arizona. Confirmed cases increased in June - KJZZ",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlFUdHRrVlU5UVFzQllsclppeVVCRzZySU9HOVdPWXRtdkpkWGNFMmVfZ1FubEVic1JrQmMxcjZ5Q25JTkxSN1RyREtacHRPRnFTY3ZjcTJfaXV0a1VHSkNwYTVjQ2ROUzdrbUkwMHNoQUlfVEpIelNTZmZ4WVc1WXZpNVFZc21iT0FMQldpUV9adUFfLWlZYUx5NWdaMEZ5dHd1emowcFhjZ2lqNDg5MnF3?oc=5",
+     "published": "Wed, 15 Jul 2026 07:00:00 GMT",
+     "source": "KJZZ",
+     "new": false
+    },
+    {
+     "title": "Measles virus detected in Sedona wastewater samples - KNAU",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOFJUOUVBQ3lVQmtsakJSOTZLOEVSaTRzWk0xRTBZaHR4Qkg0ek4yR3N6YXNjZU1kcl9memRxYnBUT2loRW5VelVSd3plYWJXQ3UxV1NXcVhFQmVLNUtrenNwQ2EzOEx0TEVoZDNxSjZJZzVXMGhTUHJSeDlpY2NSdzVKWnVTYlUwQkgyWEhySHllQnVpa0tDVXJ5N2hKQWpDeUVsaDFSb2s?oc=5",
+     "published": "Tue, 14 Jul 2026 07:00:00 GMT",
+     "source": "KNAU",
+     "new": false
+    },
+    {
+     "title": "Yavapai County Hosting Free Measles Vaccine Clinics - Signals AZ",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUW9DV09nVnV3T3JheDVLRTRlZmhpeUxvVXBhTHE2UHZDODBBelpNajMxYTNYQUFucEdudDdhWXNRNU5qTG00dUljU25aWVJwbGJYbV9tbmtoZmY3QVNtWlBWWVBYcUJJQ3BJUTdDNUlRS2Jwa1c2Zk1vd1BYYTI3cDhVTWo2Q3V5WGpjOGhvZFQ?oc=5",
+     "published": "Fri, 17 Jul 2026 07:00:00 GMT",
+     "source": "Signals AZ",
+     "new": false
+    },
+    {
+     "title": "New measles case reported in Yavapai County; virus detected at wastewater plant - AZ Family",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUEh3UXVodDNTZTE2czdYcHhIeTFoOHFKWW9oYVYxWXpNaF8xVENTYlQ0ang5QlJFZmp1eWxSdXFvaTRLeExSaXotSTZEZXJyTE8tOVU5ZEZaaXB4SVRkdTItRDY2NlBCcjE2LUxYdGhtVWxhMXNHN3VkX3dsRlZRdjM2YzZfY2liUEVnSjZjcm4tY0xvWDB6S0RtVmtNTnhVN3BqMVdqNGd4TFQwdHg4aEswa000Zw?oc=5",
+     "published": "Thu, 16 Jul 2026 07:00:00 GMT",
+     "source": "AZ Family",
+     "new": false
+    }
+   ]
   }
  ]
 }
