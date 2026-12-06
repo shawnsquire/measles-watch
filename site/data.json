@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T21:00:14+00:00",
+ "generated_at": "2026-12-06T20:59:36+00:00",
  "cdc": null,
  "regions": [
   {
@@ -57,13 +57,6 @@
      "new": false
     },
     {
-     "title": "MD health officials worry about measles spread after cases confirmed in Baltimore - Maryland Daily Record",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONk1iSENOVUQycktUbVZmbFZrQmttajBrRzZ6TDF3R3hTUmlkTkczbTdib3ZsWUI5UlZ1TzlsdTJzUUtSX1NXS1NJa3VWRy1vUzkwN2xON1htVXV1ZjFoNS1jMWRyZXBkajFveGU4Vm1YdXkwdlJvQWNYSXlwbjVIaFAzTGJMWk1mSk5IeDRCbHFGNE1vQ2xYekZ3?oc=5",
-     "published": "Tue, 01 Dec 2026 20:02:15 GMT",
-     "source": "Maryland Daily Record",
-     "new": false
-    },
-    {
      "title": "Rare breakthrough measles case flagged in Baltimore ballroom exposure - The Baltimore Banner",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdmJrVElMd3Mxc0xLOHJlS0t6ZTBCXzZ1V0s4MFpkRFgxX3BFX1EyeVRmN0FPZ0o4UmNDc0wwb0NDNzlfT1ZtX1haXzdsMk5GWnZkSjI5ZFRsTk9HOUNHRVVoc3l3OGNxelhId0ZNNC1BcTlsN0VlMTl2NWNyWHo0NnJWbjh6THdlbUxUZWNEQWVUQWdpamppdE9nbk9saThPSmU3d0dvSy15MFk?oc=5",
      "published": "Mon, 30 Nov 2026 23:30:00 GMT",
@@ -76,6 +69,13 @@
      "published": "Tue, 01 Dec 2026 21:03:38 GMT",
      "source": "CASRAI",
      "new": false
+    },
+    {
+     "title": "Breakthrough measles: What an infectious disease specialist wants you to know - WTOP News",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOamlIZkpIYTkzNlJIQUtYZlZoeHdvRDlOMlh1OHF3X2MxWnpYWlluUkZORzYyLXhLME03cFJRQXA4UHhUVWM3ZG13Vlc3d09PeHAzcC02cHdLZW9ERG1pRmJHSTBCLWtsY181UURYdjhwOFNxLUhsT2gxazZ2SUN3Tm96aDZIXzNYYXVGS2hqSTZaV3l4QWN4bkowS0EyV2xQTzdKM1lMYUVzcHhienI1OFBxUQ?oc=5",
+     "published": "Wed, 02 Dec 2026 09:24:32 GMT",
+     "source": "WTOP News",
+     "new": true
     },
     {
      "title": "Maryland confirms 3 measles cases in Baltimore - Baltimore Sun",
@@ -92,10 +92,10 @@
      "new": false
     },
     {
-     "title": "US loses measles elimination status amid record cases - FOX 5 DC",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fTXdvTklsMlNqc2tQV3J4Y0tMeXlkTUNuNVZGdEVOcDMzaVVEQ1VJOEp6eXk0eEwtem5SdFFpY3dFMkFRRTR3aVZUWlRiVXFjYUR5R3VXSy1MR1dTeFHSAWNBVV95cUxQUnY1U2lTUlk2YW81SmxQLTJLb3J3VGg4UHNWNm5ySTZLd2pROTEwSW1zLUFjRVAyQjBxa1NPNUZMUUl0b29qZ3JqSHROc25oZ214R3ZfTUNlMk1valg4enY0VFE?oc=5",
-     "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-     "source": "FOX 5 DC",
+     "title": "Maryland reports 27 measles cases since July 15, all among unvaccinated residents - WJLA",
+     "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPbjVPRVFET09hRFlCS0lILXhGLUJNbkdtdTA3SDdBcWdtSWgzNER0YUFmcEdUZVFvOVVWN19XOHZRSmVfRS1laFpUXzNkUVlFM0JEdUgwM0REODVkZHgwWWNOWnFaREpfS0dVRHJGb3hyMFR3b01OdUFwOF9SR2RJNm5qdlY0Q0ZuVm52bGhMT2FKSnNScFJqbjhYaDhTa1lRNUlYVFRSM2k1RlVTSTFNZDIwN1oya1BJU1JsdW80VmFBTTRiMF9HZUZjM0o0UmRrUVBOS1lLLUVGZFVjb2dORnNMbE9PUm41VWlualBnY3BnbGs5UURtNjBRODhUSGFpY0dQbVRfV1E2STBXM2ZGeHRQMm4xMUYzZk54Q1kyRUxxNHJfT2p5YXVFZ2xZVVpqV1JHem9nelFKd1g4SFpyRzNVV0JJVTM2QmRVa1BvRGRmNlZhTGpQaXgxN2xlM3NFT1ExVGlEUGxtZ1pQOTlIT3l3UlRyOVU5Ry1sdW9UOHhFSE9wVW1DcmltaHN2c1Qt?oc=5",
+     "published": "Mon, 24 Aug 2026 07:00:00 GMT",
+     "source": "WJLA",
      "new": false
     },
     {
@@ -197,6 +197,13 @@
      "new": false
     },
     {
+     "title": "Measles resurgence should be a wake-up call for Arizona lawmakers | Opinion - Arizona Daily Star",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVlZrOEpTRDZtdjRNUjFUcHJZb1RIdWRJckhVbnNDb3hkSy15X3hZSjA4akJESkZRcmZhUHdSZHFZWTVnSjQ4LWRzNi1WRHRaMlhFaWJyZ1R3NTRIRnFHMHZjaEp3WllmTTN2aHBNbTFmdmpYVmdoakROR1lhR1c3YkxNclQyUU5oR24w?oc=5",
+     "published": "Sun, 06 Dec 2026 12:00:00 GMT",
+     "source": "Arizona Daily Star",
+     "new": true
+    },
+    {
      "title": "US reportedly loses measles elimination status after Maricopa County cases hit 30-year high - AZ Family",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX1h4RktFVDU0RngyeC05T1hXYmRTdldPTXhDOUhjOW94M05ZZEtDcUVjc3lWZ0FuZkZOMkpCbG5OMHBIMkpzNXZObWYxaEhMLVlQR2UxdW11M2xBMEg3UjFZYW44dlhoUTB1c1MwRU84VmQ2QlN4RGZRckdvLUU0Ym05aDVyMWNxYmh4MVZoaGwyTHRmYXJRZU1SY0psRTBZT3h5Y1JLTDAtZ3lrTlVIOEVJX3VxUjJ5WTVVT2lOQQ?oc=5",
      "published": "Sun, 15 Nov 2026 08:00:00 GMT",
@@ -208,13 +215,6 @@
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01MDRnS01aRjNwMXA0bjg4amNsdmswUEEtaTdvSEJLRkVmeF9UVDFYTl9lYy02UmdPdDdEY1RxYndaZzFQYUctVld0a1ppdTlYMnZFaDR3R0RJLV95d2xQckxDM1Y1SW5NcUJCZURFM3ZQZWxIZm1DY3dRVG4?oc=5",
      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
      "source": "KTAR News 92.3 FM",
-     "new": false
-    },
-    {
-     "title": "As U.S. loses measles elimination status, vaccination rates in Arizona continue to fall - KJZZ",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTWdPWDNHRGctcXF0cU1Ic2tEZkgtb3JNeTVtOFFDR19ES1RMeHFlZFFkUU12YXJHdkhqYWVOcjAwZjFqbk43a0RhVEFHNGVvOVg3a05PMmozdHJpQTBKcmxXVTkyM1hWYzB1eVM1TVpaWkRLOEY2b0t2eExGMFhZVlhfMWxfeWhndkFmM2o5ZWxqckFOY2FnM2lXeXMzYUg0WWRBYUIxTXRVSVQycjU0M1NnWU1UeEdkUGw0OXRZdnM3Tjg?oc=5",
-     "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-     "source": "KJZZ",
      "new": false
     }
    ]
