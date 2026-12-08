@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:41:26+00:00",
+ "generated_at": "2026-12-08T23:50:45+00:00",
  "cdc": null,
  "regions": [
   {
@@ -22,17 +22,45 @@
    ],
    "news": [
     {
+     "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kU2puTzAxZ3ktbE1vNzU0RU9xZTlMYzIyb3JRaENuSnJJdnllQUJDeWs3TElwZmJmYU84dkFsc1ZKaEw0N2dTUHFVSlktVE91ejM0TG10YkRVellCcXo2X3VR?oc=5",
+     "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+     "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+     "new": false
+    },
+    {
+     "title": "Maryland pediatrician addresses measles concerns, urges families to stay up to date on vaccines - CBS News",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM3ZEWS10WmF1bThGMVdBUTNMZzJvc1JhaS0xVUFGbFB4WGRna2tLcFZIY2VtanRORGNVVVJyZVVkUDd2TmlYbTBMTHM4T21VTks0VElMWFNZT3ROTENBSERTcjFNWnB6clFWVWRNaEs1YWFKYzRlRERaM2xHdnVublFjUEN3WEFjNU1BRnlLZlI?oc=5",
+     "published": "Tue, 08 Dec 2026 21:17:00 GMT",
+     "source": "CBS News",
+     "new": true
+    },
+    {
      "title": "Marylanders asking more often about measles vaccines amid rising cases - Maryland Matters",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT2MyM1hWMVN6XzNXRFdWYUhQc0xqZjFSOHg3YlR4VEVsZnRKM09FRWJPT3owa0VRY1pGdE1FdGRMeVRZVkMwbkpWZ0NFTmhMQ0U3SWlfQVN3LS1nY0xBZW9jNXFZWWFxM1NEZ1Zrc0g3a2VWLXNZWXM4ZVpQMXUwdjRkWFM1ck43V1pUX2FNY0QxWHpyTmhrWDZET0gtc3hocDQ1Ym1MdjAyVmNuUkRj?oc=5",
      "published": "Mon, 07 Dec 2026 10:36:45 GMT",
      "source": "Maryland Matters",
+     "new": false
+    },
+    {
+     "title": "Southern Maryland Measles Outbreak: Symptoms, MMR Vaccine And Where To Get It - The BayNet",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LLXZtQVk3OWdJNXRiRzN3M0VxNlBqR1gwSmowRVA1c2dTc2NxM2xGYnlLTTU0cVd6a1YzUkhqTVU0dG5YVWRPVGdvZGE0VC1uRXN0S25wemtBc2otdUxTTWZFVWV4NVdObHBoRThlck1ZTlE?oc=5",
+     "published": "Tue, 08 Dec 2026 20:41:18 GMT",
+     "source": "The BayNet",
      "new": true
     },
     {
      "title": "Were you in these six places? Maryland officials worry about measles spread. - The Washington Post",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2NST0VyeXZJQ0QwQ1NrSThtdTNQSGZYOHlqc2o5VXJ4WkthUDhOX1l2d3docTVSbzB1NllHWVR3M0pzWjA5U0w5YjZyVHU0RUZKd3lUc2xkVGh2S3BBOEQwRktuaHFyemlsUEVUdUVEanh4VE9wS3hLeHhDOGVHd1J2bWhNY3RGclB6empLcWVYdFk5Uy0yMG1YRWtxTHZOelpZaVJ0bw?oc=5",
-     "published": "Tue, 01 Dec 2026 17:43:24 GMT",
+     "published": "Wed, 02 Dec 2026 06:19:52 GMT",
      "source": "The Washington Post",
+     "new": false
+    },
+    {
+     "title": "Baltimore City confirms 3 measles cases after exposure alert - WBAL-TV",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRS03Ty16dVhSVTJWeWhWazA3aUhqR0txejktbDh2c0NRTGo1aklmZGF5SHpXWVdheVlxTk4wNHozTndjLVVoZTVxOHpHaEZKZWFRcjYyZHpBWTY0eUExd0RtbGZ5OU1TejRkZC1URTZ5Y2RiYl9qaUpXbzhSWEdUNmw2VnBpNFlWd3hvNGswYmZKVWNMcGJMdmRB?oc=5",
+     "published": "Tue, 01 Dec 2026 01:21:00 GMT",
+     "source": "WBAL-TV",
      "new": false
     },
     {
@@ -45,49 +73,14 @@
     {
      "title": "Maryland confirms 3 measles cases in Baltimore City as outbreak status expands statewide - WBFF",
      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdkdxTm9FRUNvU1Atc1NuYVpiRU92NHJCZ0w1c3FsUVJHMHhFSzJzc05xanh2R2dZZDlLV2p6aUxBb1R6amR6SWk2Y3U0SS1YQVVjU2dObjRFM1EwQzBoYlZwT3lLLTBwNFlQTS0temdWOU5BeGRNNFViSk9hZkZ4RmgzZjREVXYzTDRJWTZVTVhnT25mQ0F4SlFUY2dpeWRoN0lPTko2M3htNXlCMnFHT3A5WG1YMUhWUzloZl9lSTdFM29QMVp3eVo4REtmZG9uTVJxbHBuMXZ6XzBJ?oc=5",
-     "published": "Tue, 01 Dec 2026 07:42:25 GMT",
+     "published": "Mon, 30 Nov 2026 08:00:00 GMT",
      "source": "WBFF",
-     "new": false
-    },
-    {
-     "title": "Baltimore City confirms 3 measles cases after exposure alert - WBAL-TV",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRS03Ty16dVhSVTJWeWhWazA3aUhqR0txejktbDh2c0NRTGo1aklmZGF5SHpXWVdheVlxTk4wNHozTndjLVVoZTVxOHpHaEZKZWFRcjYyZHpBWTY0eUExd0RtbGZ5OU1TejRkZC1URTZ5Y2RiYl9qaUpXbzhSWEdUNmw2VnBpNFlWd3hvNGswYmZKVWNMcGJMdmRB?oc=5",
-     "published": "Tue, 01 Dec 2026 01:21:00 GMT",
-     "source": "WBAL-TV",
-     "new": false
-    },
-    {
-     "title": "Maryland Health Department confirms 3 measles cases in Baltimore City - WUSA9",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWGh4SkZsNVdXYmItcU9kREliYzlKSlV1bnJwSk9yZUE4SFlOT0l1UHF1Zlpfb3VTRGFFQk5pc1VKNEFxUVNQWDV0MXdhYWFIQnYzcmtZUUhRLU1teDl2anNVS1VyNzlkdVAwVG1fNDFMZmN3WHM3TFFhSGs4bmpNcUhRZmtkLXB3LWdyaWdMV2VBVk5EN0QyVVk4WmEzY09EUXpkdmIya0ZVTzM4bmpfVVliU251d0QwSVRqbndBa1RwU1ZZVzBlMXBCaVVvYnllUzQ1LXdvNk9aRDZfWnVUSTdR?oc=5",
-     "published": "Tue, 01 Dec 2026 03:46:00 GMT",
-     "source": "WUSA9",
-     "new": false
-    },
-    {
-     "title": "Maryland confirms three Baltimore measles cases - CASRAI",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxQmZxZ3JsZWVxM0FyY053cDVsaUc0UHlLVkVLVmNSb3hXR2FMeVoxeEgwdkVROVNlWmpZUjFpdTRPUFZfTGlDeEpIZjZOdXNTMmoyVVEyd2ZuSGpwU0tjVm5KeGtkZWpxQ0pqMjFWVGUxSlZ5U0tzLV9R?oc=5",
-     "published": "Tue, 01 Dec 2026 21:03:38 GMT",
-     "source": "CASRAI",
-     "new": false
-    },
-    {
-     "title": "Rare breakthrough measles case flagged in Baltimore ballroom exposure - The Baltimore Banner",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdmJrVElMd3Mxc0xLOHJlS0t6ZTBCXzZ1V0s4MFpkRFgxX3BFX1EyeVRmN0FPZ0o4UmNDc0wwb0NDNzlfT1ZtX1haXzdsMk5GWnZkSjI5ZFRsTk9HOUNHRVVoc3l3OGNxelhId0ZNNC1BcTlsN0VlMTl2NWNyWHo0NnJWbjh6THdlbUxUZWNEQWVUQWdpamppdE9nbk9saThPSmU3d0dvSy15MFk?oc=5",
-     "published": "Mon, 30 Nov 2026 23:30:00 GMT",
-     "source": "The Baltimore Banner",
-     "new": false
-    },
-    {
-     "title": "Measles outbreak in three counties shows importance of vaccination, officials say - Maryland Matters",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVlhpY2JyQkdOLWhodW9wMXU0Z0tLVGZyQjV0OW1yUnRGRjVqNVl2WExwbkJMTkJRV1JwMXl5NHJZcy1UWlBRallrVXZKVVQzdTQtTGlkRF9JWjl0a1NoZ3J2c3hBbjV4Q0Y3WGZySDhBdkkyeEVWMUNUYUdnNTR5RkswN3dXTGtTZnlaOHRodmtpMVZ3WWVRaVAzb3VSYk1PZXh5Xy1BTGQtR0NyQTZSSHBwM1NGLWNGTEF2Zw?oc=5",
-     "published": "Tue, 25 Aug 2026 07:00:00 GMT",
-     "source": "Maryland Matters",
      "new": false
     },
     {
      "title": "Maryland confirms 3 measles cases in Baltimore - Baltimore Sun",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS2VPUWRMU2JoSnJTZXl0UFFWWXBDc3VraDQxY1AwY0xobDNNXzFLVFhCRmNtemZ2eXlKUXpUVWJ6LXFvUkVGQ1RDS3p2RUtyZUhRVkpFbGE0ai0zWHIzRHZINlRfdDZ4SkQzQ1Z3ZHpiZFJJZ1lKdzlHT1FxQjZSU05EeEkxV3NrazhrMGJ5Z1E?oc=5",
-     "published": "Tue, 01 Dec 2026 02:00:44 GMT",
+     "published": "Mon, 30 Nov 2026 08:00:00 GMT",
      "source": "Baltimore Sun",
      "new": false
     },
@@ -96,7 +89,14 @@
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxON0pITFJlZFJPTW5JRDYwOG5oQTV5bTZiYlp6TXJURlhSSXRNQ1M4Q1Q2VkhjbS14X3JjRmRXdW9iZVpiRjFuLUtmbUwxc1hfdFZ3YVM1UjdUQXFCbU5yM05ib0Nha0RtTEZrVGR3Uzl2SjREMjM5Umc0UXp6WXFDQS13?oc=5",
      "published": "Sun, 22 Nov 2026 08:00:00 GMT",
      "source": "Capital Gazette",
-     "new": true
+     "new": false
+    },
+    {
+     "title": "Measles outbreak in three counties shows importance of vaccination, officials say - Maryland Matters",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVlhpY2JyQkdOLWhodW9wMXU0Z0tLVGZyQjV0OW1yUnRGRjVqNVl2WExwbkJMTkJRV1JwMXl5NHJZcy1UWlBRallrVXZKVVQzdTQtTGlkRF9JWjl0a1NoZ3J2c3hBbjV4Q0Y3WGZySDhBdkkyeEVWMUNUYUdnNTR5RkswN3dXTGtTZnlaOHRodmtpMVZ3WWVRaVAzb3VSYk1PZXh5Xy1BTGQtR0NyQTZSSHBwM1NGLWNGTEF2Zw?oc=5",
+     "published": "Tue, 25 Aug 2026 07:00:00 GMT",
+     "source": "Maryland Matters",
+     "new": false
     },
     {
      "title": "Maryland reports 27 measles cases since July 15, all among unvaccinated residents - WJLA",
@@ -190,11 +190,11 @@
      "new": false
     },
     {
-     "title": "Measles: U.S. cases surpass 9,000 - FOX 10 Phoenix",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtVGpkQk9TN2R2cjlacnZ2c3JidHVmeG9FTEpESlotblZwdDc5VmhtY3NiSUVlSnMzU3U2ZmVQc2NxQkpfcmUyNHpncTJLMmhuWGtEYjhSYl9NYXVwQUNLb3I1MElYd9IBa0FVX3lxTE5oalZBSlI2dG5OSHJRdnhxeWhBRWZ5WkxwZ1puMm5ta2pjVzN5UzFjUUQ5VW1WZFFHNUFUbmFNVEZYUTg1aHcwUGpZVFhVRGV6b0UwMl9kQkdDMWtYaTdxMXlkcjNzX1k0SVJJ?oc=5",
-     "published": "Tue, 08 Dec 2026 00:40:30 GMT",
-     "source": "FOX 10 Phoenix",
-     "new": true
+     "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kU2puTzAxZ3ktbE1vNzU0RU9xZTlMYzIyb3JRaENuSnJJdnllQUJDeWs3TElwZmJmYU84dkFsc1ZKaEw0N2dTUHFVSlktVE91ejM0TG10YkRVellCcXo2X3VR?oc=5",
+     "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+     "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+     "new": false
     },
     {
      "title": "Measles are officially back: Arizona shoulders part of the blame - Phoenix New Times",
