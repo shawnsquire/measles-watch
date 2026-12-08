@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T20:59:36+00:00",
+ "generated_at": "2026-12-08T02:41:26+00:00",
  "cdc": null,
  "regions": [
   {
@@ -21,6 +21,13 @@
     }
    ],
    "news": [
+    {
+     "title": "Marylanders asking more often about measles vaccines amid rising cases - Maryland Matters",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT2MyM1hWMVN6XzNXRFdWYUhQc0xqZjFSOHg3YlR4VEVsZnRKM09FRWJPT3owa0VRY1pGdE1FdGRMeVRZVkMwbkpWZ0NFTmhMQ0U3SWlfQVN3LS1nY0xBZW9jNXFZWWFxM1NEZ1Zrc0g3a2VWLXNZWXM4ZVpQMXUwdjRkWFM1ck43V1pUX2FNY0QxWHpyTmhrWDZET0gtc3hocDQ1Ym1MdjAyVmNuUkRj?oc=5",
+     "published": "Mon, 07 Dec 2026 10:36:45 GMT",
+     "source": "Maryland Matters",
+     "new": true
+    },
     {
      "title": "Were you in these six places? Maryland officials worry about measles spread. - The Washington Post",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2NST0VyeXZJQ0QwQ1NrSThtdTNQSGZYOHlqc2o5VXJ4WkthUDhOX1l2d3docTVSbzB1NllHWVR3M0pzWjA5U0w5YjZyVHU0RUZKd3lUc2xkVGh2S3BBOEQwRktuaHFyemlsUEVUdUVEanh4VE9wS3hLeHhDOGVHd1J2bWhNY3RGclB6empLcWVYdFk5Uy0yMG1YRWtxTHZOelpZaVJ0bw?oc=5",
@@ -57,13 +64,6 @@
      "new": false
     },
     {
-     "title": "Rare breakthrough measles case flagged in Baltimore ballroom exposure - The Baltimore Banner",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdmJrVElMd3Mxc0xLOHJlS0t6ZTBCXzZ1V0s4MFpkRFgxX3BFX1EyeVRmN0FPZ0o4UmNDc0wwb0NDNzlfT1ZtX1haXzdsMk5GWnZkSjI5ZFRsTk9HOUNHRVVoc3l3OGNxelhId0ZNNC1BcTlsN0VlMTl2NWNyWHo0NnJWbjh6THdlbUxUZWNEQWVUQWdpamppdE9nbk9saThPSmU3d0dvSy15MFk?oc=5",
-     "published": "Mon, 30 Nov 2026 23:30:00 GMT",
-     "source": "The Baltimore Banner",
-     "new": false
-    },
-    {
      "title": "Maryland confirms three Baltimore measles cases - CASRAI",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxQmZxZ3JsZWVxM0FyY053cDVsaUc0UHlLVkVLVmNSb3hXR2FMeVoxeEgwdkVROVNlWmpZUjFpdTRPUFZfTGlDeEpIZjZOdXNTMmoyVVEyd2ZuSGpwU0tjVm5KeGtkZWpxQ0pqMjFWVGUxSlZ5U0tzLV9R?oc=5",
      "published": "Tue, 01 Dec 2026 21:03:38 GMT",
@@ -71,17 +71,10 @@
      "new": false
     },
     {
-     "title": "Breakthrough measles: What an infectious disease specialist wants you to know - WTOP News",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOamlIZkpIYTkzNlJIQUtYZlZoeHdvRDlOMlh1OHF3X2MxWnpYWlluUkZORzYyLXhLME03cFJRQXA4UHhUVWM3ZG13Vlc3d09PeHAzcC02cHdLZW9ERG1pRmJHSTBCLWtsY181UURYdjhwOFNxLUhsT2gxazZ2SUN3Tm96aDZIXzNYYXVGS2hqSTZaV3l4QWN4bkowS0EyV2xQTzdKM1lMYUVzcHhienI1OFBxUQ?oc=5",
-     "published": "Wed, 02 Dec 2026 09:24:32 GMT",
-     "source": "WTOP News",
-     "new": true
-    },
-    {
-     "title": "Maryland confirms 3 measles cases in Baltimore - Baltimore Sun",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS2VPUWRMU2JoSnJTZXl0UFFWWXBDc3VraDQxY1AwY0xobDNNXzFLVFhCRmNtemZ2eXlKUXpUVWJ6LXFvUkVGQ1RDS3p2RUtyZUhRVkpFbGE0ai0zWHIzRHZINlRfdDZ4SkQzQ1Z3ZHpiZFJJZ1lKdzlHT1FxQjZSU05EeEkxV3NrazhrMGJ5Z1E?oc=5",
-     "published": "Tue, 01 Dec 2026 02:00:44 GMT",
-     "source": "Baltimore Sun",
+     "title": "Rare breakthrough measles case flagged in Baltimore ballroom exposure - The Baltimore Banner",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdmJrVElMd3Mxc0xLOHJlS0t6ZTBCXzZ1V0s4MFpkRFgxX3BFX1EyeVRmN0FPZ0o4UmNDc0wwb0NDNzlfT1ZtX1haXzdsMk5GWnZkSjI5ZFRsTk9HOUNHRVVoc3l3OGNxelhId0ZNNC1BcTlsN0VlMTl2NWNyWHo0NnJWbjh6THdlbUxUZWNEQWVUQWdpamppdE9nbk9saThPSmU3d0dvSy15MFk?oc=5",
+     "published": "Mon, 30 Nov 2026 23:30:00 GMT",
+     "source": "The Baltimore Banner",
      "new": false
     },
     {
@@ -92,17 +85,24 @@
      "new": false
     },
     {
+     "title": "Maryland confirms 3 measles cases in Baltimore - Baltimore Sun",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS2VPUWRMU2JoSnJTZXl0UFFWWXBDc3VraDQxY1AwY0xobDNNXzFLVFhCRmNtemZ2eXlKUXpUVWJ6LXFvUkVGQ1RDS3p2RUtyZUhRVkpFbGE0ai0zWHIzRHZINlRfdDZ4SkQzQ1Z3ZHpiZFJJZ1lKdzlHT1FxQjZSU05EeEkxV3NrazhrMGJ5Z1E?oc=5",
+     "published": "Tue, 01 Dec 2026 02:00:44 GMT",
+     "source": "Baltimore Sun",
+     "new": false
+    },
+    {
+     "title": "Virginia reports first measles-associated death since 1978 - Capital Gazette",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxON0pITFJlZFJPTW5JRDYwOG5oQTV5bTZiYlp6TXJURlhSSXRNQ1M4Q1Q2VkhjbS14X3JjRmRXdW9iZVpiRjFuLUtmbUwxc1hfdFZ3YVM1UjdUQXFCbU5yM05ib0Nha0RtTEZrVGR3Uzl2SjREMjM5Umc0UXp6WXFDQS13?oc=5",
+     "published": "Sun, 22 Nov 2026 08:00:00 GMT",
+     "source": "Capital Gazette",
+     "new": true
+    },
+    {
      "title": "Maryland reports 27 measles cases since July 15, all among unvaccinated residents - WJLA",
      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPbjVPRVFET09hRFlCS0lILXhGLUJNbkdtdTA3SDdBcWdtSWgzNER0YUFmcEdUZVFvOVVWN19XOHZRSmVfRS1laFpUXzNkUVlFM0JEdUgwM0REODVkZHgwWWNOWnFaREpfS0dVRHJGb3hyMFR3b01OdUFwOF9SR2RJNm5qdlY0Q0ZuVm52bGhMT2FKSnNScFJqbjhYaDhTa1lRNUlYVFRSM2k1RlVTSTFNZDIwN1oya1BJU1JsdW80VmFBTTRiMF9HZUZjM0o0UmRrUVBOS1lLLUVGZFVjb2dORnNMbE9PUm41VWlualBnY3BnbGs5UURtNjBRODhUSGFpY0dQbVRfV1E2STBXM2ZGeHRQMm4xMUYzZk54Q1kyRUxxNHJfT2p5YXVFZ2xZVVpqV1JHem9nelFKd1g4SFpyRzNVV0JJVTM2QmRVa1BvRGRmNlZhTGpQaXgxN2xlM3NFT1ExVGlEUGxtZ1pQOTlIT3l3UlRyOVU5Ry1sdW9UOHhFSE9wVW1DcmltaHN2c1Qt?oc=5",
      "published": "Mon, 24 Aug 2026 07:00:00 GMT",
      "source": "WJLA",
-     "new": false
-    },
-    {
-     "title": "Health officials declare measles outbreak in three Maryland counties - NottinghamMD.com",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZT0JZTG56ekZXZVhhWTBKbTkySWlvMlkxVGFEaDdLMFg4a09kX01oaGlKZVdGZ0pXWmFueno1MnFpbEtaamdVR1dFRzFXV0t1ak9td3Riay1LZ3VSZ3hxSGtwbEUxUFpqMjBFakt0SQ?oc=5",
-     "published": "Mon, 24 Aug 2026 07:00:00 GMT",
-     "source": "NottinghamMD.com",
      "new": false
     }
    ]
@@ -162,24 +162,10 @@
      "new": false
     },
     {
-     "title": "Additional measles public exposure locations confirmed in Coconino County - Coconino.az.gov",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBROGdMemZ2R3JkYTVOZ3VneDhkaDRoSlpCUm9WNmVGN0Q2cFZ1UmVTX2tyd2lydS1hYTlIcDhVUXlWdllyY3o4MjMxY2xvUHZQV083YTF1TDYyQkVaR1lsLXV2N3dZQjA?oc=5",
-     "published": "Mon, 30 Mar 2026 22:21:43 GMT",
-     "source": "Coconino.az.gov",
-     "new": false
-    },
-    {
      "title": "Measles continues to spread in Arizona. Confirmed cases increased in June - KJZZ",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlFUdHRrVlU5UVFzQllsclppeVVCRzZySU9HOVdPWXRtdkpkWGNFMmVfZ1FubEVic1JrQmMxcjZ5Q25JTkxSN1RyREtacHRPRnFTY3ZjcTJfaXV0a1VHSkNwYTVjQ2ROUzdrbUkwMHNoQUlfVEpIelNTZmZ4WVc1WXZpNVFZc21iT0FMQldpUV9adUFfLWlZYUx5NWdaMEZ5dHd1emowcFhjZ2lqNDg5MnF3?oc=5",
      "published": "Wed, 15 Jul 2026 07:00:00 GMT",
      "source": "KJZZ",
-     "new": false
-    },
-    {
-     "title": "First Coconino County measles case of 2026 confirmed in Page - Navajo Times",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZXFkMWZSWkxieW1OTzBkNVNPRU5wcGQzOFpoekV6MnBkRzlqZEphaVFxYkF5ZXZIRHBFbEYwaWlZUktqbzlXWHdtOE9YVlM5Wm8xemh1WkpmQWg1T1k5aEJodWFyMmxuMzBRVU9pQWFUVmZGSy1zdlZ1VG9XUURiXzh0cmVVekdfZm13NGpsaGFNR1prRlhySg?oc=5",
-     "published": "Sat, 21 Mar 2026 02:26:34 GMT",
-     "source": "Navajo Times",
      "new": false
     },
     {
@@ -190,18 +176,32 @@
      "new": false
     },
     {
+     "title": "Yavapai County Hosting Free Measles Vaccine Clinics - Signals AZ",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUW9DV09nVnV3T3JheDVLRTRlZmhpeUxvVXBhTHE2UHZDODBBelpNajMxYTNYQUFucEdudDdhWXNRNU5qTG00dUljU25aWVJwbGJYbV9tbmtoZmY3QVNtWlBWWVBYcUJJQ3BJUTdDNUlRS2Jwa1c2Zk1vd1BYYTI3cDhVTWo2Q3V5WGpjOGhvZFQ?oc=5",
+     "published": "Fri, 17 Jul 2026 07:00:00 GMT",
+     "source": "Signals AZ",
+     "new": false
+    },
+    {
+     "title": "New measles case reported in Yavapai County; virus detected at wastewater plant - AZ Family",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUEh3UXVodDNTZTE2czdYcHhIeTFoOHFKWW9oYVYxWXpNaF8xVENTYlQ0ang5QlJFZmp1eWxSdXFvaTRLeExSaXotSTZEZXJyTE8tOVU5ZEZaaXB4SVRkdTItRDY2NlBCcjE2LUxYdGhtVWxhMXNHN3VkX3dsRlZRdjM2YzZfY2liUEVnSjZjcm4tY0xvWDB6S0RtVmtNTnhVN3BqMVdqNGd4TFQwdHg4aEswa000Zw?oc=5",
+     "published": "Thu, 16 Jul 2026 07:00:00 GMT",
+     "source": "AZ Family",
+     "new": false
+    },
+    {
+     "title": "Measles: U.S. cases surpass 9,000 - FOX 10 Phoenix",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtVGpkQk9TN2R2cjlacnZ2c3JidHVmeG9FTEpESlotblZwdDc5VmhtY3NiSUVlSnMzU3U2ZmVQc2NxQkpfcmUyNHpncTJLMmhuWGtEYjhSYl9NYXVwQUNLb3I1MElYd9IBa0FVX3lxTE5oalZBSlI2dG5OSHJRdnhxeWhBRWZ5WkxwZ1puMm5ta2pjVzN5UzFjUUQ5VW1WZFFHNUFUbmFNVEZYUTg1aHcwUGpZVFhVRGV6b0UwMl9kQkdDMWtYaTdxMXlkcjNzX1k0SVJJ?oc=5",
+     "published": "Tue, 08 Dec 2026 00:40:30 GMT",
+     "source": "FOX 10 Phoenix",
+     "new": true
+    },
+    {
      "title": "Measles are officially back: Arizona shoulders part of the blame - Phoenix New Times",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sMmNaeWtoSGlITExTLTh3a0Q5WC1hVTloS1lTakRqSFBhS2ZYdmlTeHREYjdrNDJnRzk1aWlqcGtMSXZHWUYyTUozSlcxVnZlTlhWRk1hYmE2RHl5VjctV09SOUpXX25RclVTMElJbUtkMzYxY244XzlSS2Mwanc?oc=5",
      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
      "source": "Phoenix New Times",
      "new": false
-    },
-    {
-     "title": "Measles resurgence should be a wake-up call for Arizona lawmakers | Opinion - Arizona Daily Star",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVlZrOEpTRDZtdjRNUjFUcHJZb1RIdWRJckhVbnNDb3hkSy15X3hZSjA4akJESkZRcmZhUHdSZHFZWTVnSjQ4LWRzNi1WRHRaMlhFaWJyZ1R3NTRIRnFHMHZjaEp3WllmTTN2aHBNbTFmdmpYVmdoakROR1lhR1c3YkxNclQyUU5oR24w?oc=5",
-     "published": "Sun, 06 Dec 2026 12:00:00 GMT",
-     "source": "Arizona Daily Star",
-     "new": true
     },
     {
      "title": "US reportedly loses measles elimination status after Maricopa County cases hit 30-year high - AZ Family",
@@ -211,10 +211,10 @@
      "new": false
     },
     {
-     "title": "Measles cases surge higher in Maricopa County - KTAR News 92.3 FM",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01MDRnS01aRjNwMXA0bjg4amNsdmswUEEtaTdvSEJLRkVmeF9UVDFYTl9lYy02UmdPdDdEY1RxYndaZzFQYUctVld0a1ppdTlYMnZFaDR3R0RJLV95d2xQckxDM1Y1SW5NcUJCZURFM3ZQZWxIZm1DY3dRVG4?oc=5",
-     "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-     "source": "KTAR News 92.3 FM",
+     "title": "Measles resurgence should be a wake-up call for Arizona lawmakers | Opinion - Arizona Daily Star",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVlZrOEpTRDZtdjRNUjFUcHJZb1RIdWRJckhVbnNDb3hkSy15X3hZSjA4akJESkZRcmZhUHdSZHFZWTVnSjQ4LWRzNi1WRHRaMlhFaWJyZ1R3NTRIRnFHMHZjaEp3WllmTTN2aHBNbTFmdmpYVmdoakROR1lhR1c3YkxNclQyUU5oR24w?oc=5",
+     "published": "Sun, 06 Dec 2026 12:00:00 GMT",
+     "source": "Arizona Daily Star",
      "new": false
     }
    ]
