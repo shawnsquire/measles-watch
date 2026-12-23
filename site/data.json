@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:44:16+00:00",
+ "generated_at": "2026-12-23T03:02:40+00:00",
  "cdc": null,
  "regions": [
   {
@@ -24,9 +24,9 @@
     {
      "title": "CDC plans to regain measles elimination status as Maryland hits 80 cases - Baltimore Sun",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWllsZWJpazg1VzB0SWRjMFlOWTRoRThtQ244TjF0ejA1QkF4SmY0Y2ZEZnNfTnAzWW80VFBRak5xcVdlTmRMQ3hrSmdPTy14a2ozNVJUM0lxSWtmTTlPM3d0VkxiUFIyWHk4WUZ5WTdwRUpubW1qdGFxeVdUbEEwX25IcE0?oc=5",
-     "published": "Tue, 22 Dec 2026 17:28:38 GMT",
+     "published": "Tue, 22 Dec 2026 22:54:27 GMT",
      "source": "Baltimore Sun",
-     "new": true
+     "new": false
     },
     {
      "title": "Recent visitor to Strathmore had measles, Maryland health officials say - Maryland Matters",
@@ -94,7 +94,7 @@
     {
      "title": "Measles exposure warning issued for Music Center at Strathmore in Bethesda - Baltimore Sun",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGxtcTk4dXI4eVJ2WDE4RWtwYlU3RDhUcUNESE1ueU9mN0l6WVNLbW14WGRBb3dhdFE1aXB0clF5QjRXRXZmdFZrWUtDUWxqMmdUSEJWbTlhRVF6dXVIWFlOUEJCcTZfczU0UlN1S1o3VFN1MHlIbkgySUF2RFBnNl96TQ?oc=5",
-     "published": "Sun, 13 Dec 2026 20:45:52 GMT",
+     "published": "Sun, 13 Dec 2026 08:00:00 GMT",
      "source": "Baltimore Sun",
      "new": false
     },
@@ -134,9 +134,23 @@
    ],
    "news": [
     {
-     "title": "Measles virus detected in wastewater from the Sedona Wastewater Treatment Plant - Coconino.az.gov",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05c3dJeDhlOTdPU21HRVgyUzhrTEpjMlVSTFRHdDJUOEtDSlpzNENpMUprWm5XWGR4d0o4VGcxWVhHYWxoYW9rMlU0WjVIZVJoT18yWUVLZkhBSnU4blo1Wi1wVXlOMUE?oc=5",
-     "published": "Tue, 14 Jul 2026 22:35:20 GMT",
+     "title": "Coconino County advances forest restoration and wildfire mitigation through new IGA - Coconino.az.gov",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Jc0RVaUF6emw5XzU3X2xEUmJ4STNaSExtVlpnVkZ1Z2lqRC1RUWZIbUc2NmMzOEN0UXVJbWR3RzNLRjBaY1hiczNRX3Q3Mlh4SE1lYTl0NFBqbklJZGFRQ3Vn?oc=5",
+     "published": "Thu, 10 Dec 2026 10:03:48 GMT",
+     "source": "Coconino.az.gov",
+     "new": false
+    },
+    {
+     "title": "Public health officials standardize definition of measles death - Arizona Daily Sun",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVTVqZ0FQOXBkNXpLV3Nfd2ZqZVFBSUNUc25nVTh0T3VnVE5XWjBIYVEzcWZLU2F2b3YybFRoNUI4bkVteFJhRjNaSkZ3cnl4TkVGS0Y2eC1QMEhCcThjVjgyRVh0UzJ6RjB5d2pnNTQzc2tWTk9aWU96bEZyOWE0RkoySHBLaGNHQklocW4zOHFtVllITmhVVlhKZS0xV2N6cnN0VTNwa0toVHN3OW1vTUttVHJ0OVpTV3JvUDhCbWJYV3Q1ZVVicTFPaUtHZXR1Vm5rNExFWWpTRUV4dDRDVkFZRHM?oc=5",
+     "published": "Mon, 14 Dec 2026 22:30:00 GMT",
+     "source": "Arizona Daily Sun",
+     "new": false
+    },
+    {
+     "title": "Veterans Day closures for Coconino County - Coconino.az.gov",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92QWhMRFdwZnRGM1VadzM3TW9qcnZkTnBQci1xVFBxelV1UVZONGNoSHhtQUVydGdqZDdoOXZIUF85WERkNTZIN2xUdjRaWV93eDVHX28xQXJ1aUNqZXVsWVNR?oc=5",
+     "published": "Thu, 10 Dec 2026 10:05:00 GMT",
      "source": "Coconino.az.gov",
      "new": false
     },
@@ -152,20 +166,6 @@
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDZJYU1nVVpYWTN1RjhjeWQtUHVhdkxRUk0wNGtBSlpGaFZWZWpTN2M4VjYwRUV1SUs5LVFxMXpNTzNFOThMMmlLVmdGckREeE9uQVYta2pNZHVmc3MxMHR3aFBteUp5dDh4TTRBcFI1bkMyRE9nUjgzSGpoYVh2Umdfd0xvdkM0bG9HLUFmdjRhUnhISzF3RGpqSjZwUmRTTlBwblJzb2c4dWVaQVZWbmhR0gHGAUFVX3lxTE0waWhscHFNNFhfUFYzZnhfNVNUazU1bnB2OU1qYnhId2c3bVdmNVFwZGstVUNhS2FyTmkwZ2owa1lBWkVyRUpJVzdCdE53aDdHbkJ3WlpMc1lHTERFWUYtZEZmSEwwSXRaRWdTRmVLZFNmbXNZUm1FZklxZHlnTDRqdFl3UlBKYWJ3akFoVXdsdEdUOXlJOGdzT2VmUWhQMnRxcm5nUTc1R3pTUkVWb1BQUlU1UGt4SEhkNTlFTDR5X2d6bl9NQQ?oc=5",
      "published": "Thu, 16 Jul 2026 07:00:00 GMT",
      "source": "AZ Family",
-     "new": false
-    },
-    {
-     "title": "Public health officials standardize definition of measles death - Arizona Daily Sun",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVTVqZ0FQOXBkNXpLV3Nfd2ZqZVFBSUNUc25nVTh0T3VnVE5XWjBIYVEzcWZLU2F2b3YybFRoNUI4bkVteFJhRjNaSkZ3cnl4TkVGS0Y2eC1QMEhCcThjVjgyRVh0UzJ6RjB5d2pnNTQzc2tWTk9aWU96bEZyOWE0RkoySHBLaGNHQklocW4zOHFtVllITmhVVlhKZS0xV2N6cnN0VTNwa0toVHN3OW1vTUttVHJ0OVpTV3JvUDhCbWJYV3Q1ZVVicTFPaUtHZXR1Vm5rNExFWWpTRUV4dDRDVkFZRHM?oc=5",
-     "published": "Mon, 14 Dec 2026 22:30:00 GMT",
-     "source": "Arizona Daily Sun",
-     "new": false
-    },
-    {
-     "title": "Veterans Day closures for Coconino County - Coconino.az.gov",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92QWhMRFdwZnRGM1VadzM3TW9qcnZkTnBQci1xVFBxelV1UVZONGNoSHhtQUVydGdqZDdoOXZIUF85WERkNTZIN2xUdjRaWV93eDVHX28xQXJ1aUNqZXVsWVNR?oc=5",
-     "published": "Thu, 10 Dec 2026 10:05:00 GMT",
-     "source": "Coconino.az.gov",
      "new": false
     },
     {
@@ -187,34 +187,6 @@
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOFJUOUVBQ3lVQmtsakJSOTZLOEVSaTRzWk0xRTBZaHR4Qkg0ek4yR3N6YXNjZU1kcl9memRxYnBUT2loRW5VelVSd3plYWJXQ3UxV1NXcVhFQmVLNUtrenNwQ2EzOEx0TEVoZDNxSjZJZzVXMGhTUHJSeDlpY2NSdzVKWnVTYlUwQkgyWEhySHllQnVpa0tDVXJ5N2hKQWpDeUVsaDFSb2s?oc=5",
      "published": "Tue, 14 Jul 2026 07:00:00 GMT",
      "source": "KNAU",
-     "new": false
-    },
-    {
-     "title": "Arizona can fight measles without giving up parental choice | Opinion - azcentral.com and The Arizona Republic",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZHZsajE2X3dMdjhDZ3V6Ui1ld21YS2JydGItandHb1BVZGtRTk90T2hRX25rYlRKNUlZSURjb09xZzB6OURkcV9Qc0Y2SV9Wb1gxZzVTSEZ6OFEzcnpkY1V2YnU3X0ZKRkVNZFRRbnRvVlVSOXIzaVJkZ0plSnVNX3Nzc0tablo1VVg0VTQ3UmFnMWxaTFA4bzk4T256aG9ETWdjSUswU1RKWWlUSFVOdnlTcGNIcmlLUXc?oc=5",
-     "published": "Tue, 22 Dec 2026 12:02:00 GMT",
-     "source": "azcentral.com and The Arizona Republic",
-     "new": true
-    },
-    {
-     "title": "US reportedly loses measles elimination status after Maricopa County cases hit 30-year high - AZ Family",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX1h4RktFVDU0RngyeC05T1hXYmRTdldPTXhDOUhjOW94M05ZZEtDcUVjc3lWZ0FuZkZOMkpCbG5OMHBIMkpzNXZObWYxaEhMLVlQR2UxdW11M2xBMEg3UjFZYW44dlhoUTB1c1MwRU84VmQ2QlN4RGZRckdvLUU0Ym05aDVyMWNxYmh4MVZoaGwyTHRmYXJRZU1SY0psRTBZT3h5Y1JLTDAtZ3lrTlVIOEVJX3VxUjJ5WTVVT2lOQQ?oc=5",
-     "published": "Sun, 15 Nov 2026 08:00:00 GMT",
-     "source": "AZ Family",
-     "new": false
-    },
-    {
-     "title": "Measles are officially back: Arizona shoulders part of the blame - Phoenix New Times",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sMmNaeWtoSGlITExTLTh3a0Q5WC1hVTloS1lTakRqSFBhS2ZYdmlTeHREYjdrNDJnRzk1aWlqcGtMSXZHWUYyTUozSlcxVnZlTlhWRk1hYmE2RHl5VjctV09SOUpXX25RclVTMElJbUtkMzYxY244XzlSS2Mwanc?oc=5",
-     "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-     "source": "Phoenix New Times",
-     "new": false
-    },
-    {
-     "title": "As U.S. loses measles elimination status, vaccination rates in Arizona continue to fall - KJZZ",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTWdPWDNHRGctcXF0cU1Ic2tEZkgtb3JNeTVtOFFDR19ES1RMeHFlZFFkUU12YXJHdkhqYWVOcjAwZjFqbk43a0RhVEFHNGVvOVg3a05PMmozdHJpQTBKcmxXVTkyM1hWYzB1eVM1TVpaWkRLOEY2b0t2eExGMFhZVlhfMWxfeWhndkFmM2o5ZWxqckFOY2FnM2lXeXMzYUg0WWRBYUIxTXRVSVQycjU0M1NnWU1UeEdkUGw0OXRZdnM3Tjg?oc=5",
-     "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-     "source": "KJZZ",
      "new": false
     }
    ]
