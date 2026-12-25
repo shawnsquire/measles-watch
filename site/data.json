@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:18:58+00:00",
+ "generated_at": "2026-12-25T19:06:53+00:00",
  "cdc": null,
  "regions": [
   {
@@ -33,20 +33,13 @@
      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSFlnRFJJbkMtRjExXzNObXFfaC1TZFdUSTZGY3FWNjhUWDNkSFBTZzlUWWNFWXI0YVZ0NnV6bmJpbjNFejFwVC1aY0ZBNllCR081UjNUZjMwMjk2bV9sZXpTRFNxaGVMYUozQ3RFY1dPMlhadUp6aFg3R29mbGFvdlRVNmFRbTZTenZLcWY0aGdaTWhwM2F5bEhrdUJzVTBRSzlFTmhma3hRdEdqZUtuYkp0eEtyN2RzZ3hibnRBQTNsUlBJUUJzemFNaWZXQ0p5eDNTR1E1MF9MTGtleEF4MlJLWDA?oc=5",
      "published": "Wed, 23 Dec 2026 03:00:00 GMT",
      "source": "thesentinel.com",
-     "new": true
+     "new": false
     },
     {
      "title": "Recent visitor to Strathmore had measles, Maryland health officials say - Maryland Matters",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZE5mNkpaTkk1cUx0ZG4tcjFpRWFsUkRUVG1VQURNNC1La0gzY0FwVU02SW4wMkgzTkluY3lKT2NfTWZob1J2NFR4WUlRejFUVEp6SkV1bUtxcUxSVVhwTGhBa3h0b2lZTlRMWHNYV2tWZ053aWdOTFk1dm1mX29LcmZIOUhTYTF3djZiZVBPSDQ0M0tFZF9tYThPdjBUOXVkZDdUWUJveWxaU25kWkZV?oc=5",
      "published": "Sun, 13 Dec 2026 08:00:00 GMT",
      "source": "Maryland Matters",
-     "new": false
-    },
-    {
-     "title": "Recent visitor to Strathmore had measles, Maryland health officials say - WTOP News",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOWl2LV9rUldBbmFtcnl5ZEN2OUh5QmdxQXZyMV8tZjd0RXRkeHY0bjlDbEtpZVJ3dGtLSE5Nb1NfQnlGNWN6WmZnR0ZadW9rNmYtUG9TWS1uVEY1RWZYalE4Y1ZYMVBaUUxFMGhqcmU5ZUptVzlZN092MTM2NFNqYXlJXzlaZ1IteDNoOTV2QWg2bmtMV3dmbGIwbHNFeUp3dzk5Y2VjaHY?oc=5",
-     "published": "Sat, 12 Dec 2026 08:00:00 GMT",
-     "source": "WTOP News",
      "new": false
     },
     {
@@ -57,6 +50,13 @@
      "new": false
     },
     {
+     "title": "Recent visitor to Strathmore had measles, Maryland health officials say - WTOP News",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOWl2LV9rUldBbmFtcnl5ZEN2OUh5QmdxQXZyMV8tZjd0RXRkeHY0bjlDbEtpZVJ3dGtLSE5Nb1NfQnlGNWN6WmZnR0ZadW9rNmYtUG9TWS1uVEY1RWZYalE4Y1ZYMVBaUUxFMGhqcmU5ZUptVzlZN092MTM2NFNqYXlJXzlaZ1IteDNoOTV2QWg2bmtMV3dmbGIwbHNFeUp3dzk5Y2VjaHY?oc=5",
+     "published": "Sat, 12 Dec 2026 08:00:00 GMT",
+     "source": "WTOP News",
+     "new": false
+    },
+    {
      "title": "CDC plans to regain measles elimination status as Maryland hits 80 cases - Baltimore Sun",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWllsZWJpazg1VzB0SWRjMFlOWTRoRThtQ244TjF0ejA1QkF4SmY0Y2ZEZnNfTnAzWW80VFBRak5xcVdlTmRMQ3hrSmdPTy14a2ozNVJUM0lxSWtmTTlPM3d0VkxiUFIyWHk4WUZ5WTdwRUpubW1qdGFxeVdUbEEwX25IcE0?oc=5",
      "published": "Tue, 22 Dec 2026 22:54:27 GMT",
@@ -64,17 +64,17 @@
      "new": false
     },
     {
-     "title": "St. Mary's County seeing measles outbreak of at least 42 confirmed cases - NBC4 Washington",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQVYxQnNISGViM0w0ejdMY3FFUmFjRTYtclNwbHFoZU4xZHVLeEZieUFSM1hERzhYeUVOMllZd3Z4S1c2VWI3cGZ2aWsxTE9ONHh4Z19iSmloSWdISHREbXU2TVV2MUlrZzhDU1dyTzRsdTMtOXd5dzdVcTFHODUyVkw0aFl2ZDJsZWl1ZVU3YzJraUVvMGJsSEtIazd0NE9WclJqWlJ2TDNoRDBDOXRiSGc1US1NT1o1T0l5V9IBxAFBVV95cUxQRzMzbVdyTExPOERnMmZ0bXBNeXFNUkpva0J6RWE3Z2VNRkRObXlGYm5kc0lCWEtOeERSRlNWVFpzWm5nYmp3UlBtRWxqMHpxNXM4RVdjRnA1ZGJySDJrbjhQc2d6Q2ZoMmdkZGtRVmlUMUdqQVM3c0tGUHlYUTdFWE1jVTNlRmhaaXdYZzdTZ3NubHhVeFJvM2ZsN241QXMtWi0yXzhRbUpFMk9JSVJJZnpxdmI1bXBQUmJ0RGhxaFQzQXl4?oc=5",
-     "published": "Thu, 17 Dec 2026 23:12:49 GMT",
-     "source": "NBC4 Washington",
-     "new": false
-    },
-    {
      "title": "Maryland Health Department confirms 3 measles cases in Baltimore City - WUSA9",
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWGh4SkZsNVdXYmItcU9kREliYzlKSlV1bnJwSk9yZUE4SFlOT0l1UHF1Zlpfb3VTRGFFQk5pc1VKNEFxUVNQWDV0MXdhYWFIQnYzcmtZUUhRLU1teDl2anNVS1VyNzlkdVAwVG1fNDFMZmN3WHM3TFFhSGs4bmpNcUhRZmtkLXB3LWdyaWdMV2VBVk5EN0QyVVk4WmEzY09EUXpkdmIya0ZVTzM4bmpfVVliU251d0QwSVRqbndBa1RwU1ZZVzBlMXBCaVVvYnllUzQ1LXdvNk9aRDZfWnVUSTdR?oc=5",
      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
      "source": "WUSA9",
+     "new": false
+    },
+    {
+     "title": "Measles patient visited Strathmore last week - NBC4 Washington",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeWxOLThMNkNLbkxJdjlnajZsZ0cxOEUzOVp0SnhfSXRIVG1zSmpLNWZLdjV4VnlLZ2JBWnFfWjhULVhMSkJmM1hTUlY4VmFHSVY0R0hLTWROTWcxM3pWUXFPV3dzeURvWUlESFdjSy1iejBZdkgzaHVrU0wxV19xRWwzNG5ON1NGT1MyVmFtMThUeE01YnE1X2VlOTJSQW1qX2UzaU130gGuAUFVX3lxTFBrYmFUVkhKc0FhY0lSODE1eDBQdE9ZbVBFRVhQYzBmaWtOTlJqUk5OS0VtQUVoZU9hVE9mUjZBZ0dJV2dLSzVEZVVoa2lmTXRHUkN6cGhVMUxiVXJBYnRlUlB1VjJBMExLVDVKdFJ6ZEhIbklNNTdZY2loZTZBNkVfYlRia3kxSGdaUy1KR1c1ZENuRnFsWWpCYUhqNDNwV0p6TEI3MWdBaGpiVmRSQQ?oc=5",
+     "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+     "source": "NBC4 Washington",
      "new": false
     },
     {
@@ -92,17 +92,17 @@
      "new": false
     },
     {
-     "title": "Measles outbreak reported in several Virginia counties: Health Department - FOX 5 DC",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZUVjQkFQcl81VVhPY21rSkkyeWozS2Q5MkZlb3FFZTZ0OTFpeTBFcHJpTHNRZk9PcmJ4TjNyVTQ2Q0JnUGtub2dlUUFsSnljVHF5dEo5Y01ORDdsTTNpdzRlb1doUEg3cjRPbEllVGgtcTRQZXRrSWNzczZZdmdDQTE4YUZWRFd4TnZPVWxQMS1VMnNPRkZYZl9OSVhFd9IBowFBVV95cUxOeHp1dFc1ZVNnUG5qdUgzY2c5SHZfRGs4YS1aWVVUX0d1ejNkZ1o1RGJJalNOWlZUSm1iNTRHakxfUk1YN1k3ZnhvQTFDazFxLThfam5WNUhURW1wLWtzX0ZWaEhtUWtkT1F4dGNUUGp6R0ttQlZYcEZReTVIZTJ3cFpGcjFyMkVVOTlfck8waWgwMjByVEpnY1I4Y3BWaHl5Wnkw?oc=5",
-     "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-     "source": "FOX 5 DC",
-     "new": true
-    },
-    {
      "title": "Measles outbreak in three counties shows importance of vaccination, officials say - Maryland Matters",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVlhpY2JyQkdOLWhodW9wMXU0Z0tLVGZyQjV0OW1yUnRGRjVqNVl2WExwbkJMTkJRV1JwMXl5NHJZcy1UWlBRallrVXZKVVQzdTQtTGlkRF9JWjl0a1NoZ3J2c3hBbjV4Q0Y3WGZySDhBdkkyeEVWMUNUYUdnNTR5RkswN3dXTGtTZnlaOHRodmtpMVZ3WWVRaVAzb3VSYk1PZXh5Xy1BTGQtR0NyQTZSSHBwM1NGLWNGTEF2Zw?oc=5",
      "published": "Tue, 25 Aug 2026 07:00:00 GMT",
      "source": "Maryland Matters",
+     "new": false
+    },
+    {
+     "title": "Unvaccinated teen dies in Ohio\u2019s first measles-associated death in decades - Baltimore Sun",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUFMxQ2pTWFc3T1lCcGV1N2g3enRKeEpTRkIyT1NDcElkVkhDSlBFNGpBQk91WUtBZDRHT20xWExxNkRzV2syLWRhUkRjbUJ5QUNpYzV0XzlLLWh0WTBnQXFEbi1QODFSUFNLTDFMOFE0a0M3U2tWREp5bURLMl9HbVZ3cG1USy16UWJiY2NVdXQwOEJJUUo0c3JyMlc4a0tnOGNGcXlUUUxURUx6MTV5amJySW0?oc=5",
+     "published": "Mon, 14 Dec 2026 16:56:28 GMT",
+     "source": "Baltimore Sun",
      "new": false
     }
    ]
@@ -134,31 +134,24 @@
    ],
    "news": [
     {
-     "title": "Coconino County advances forest restoration and wildfire mitigation through new IGA - Coconino.az.gov",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Jc0RVaUF6emw5XzU3X2xEUmJ4STNaSExtVlpnVkZ1Z2lqRC1RUWZIbUc2NmMzOEN0UXVJbWR3RzNLRjBaY1hiczNRX3Q3Mlh4SE1lYTl0NFBqbklJZGFRQ3Vn?oc=5",
-     "published": "Thu, 10 Dec 2026 10:03:48 GMT",
-     "source": "Coconino.az.gov",
-     "new": false
-    },
-    {
-     "title": "Coconino County presents 22nd Annual Sustainable Building Tour - Coconino.az.gov",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNQUV3T0wxSDRpQXlFc0cxX1ZMNFl6TFQ1aUVJYkFDdDlfWGt2ZEJvTHMyVlduUWlGdV8wR2ZXTjFfbXdvSGhCS2dGSE85QzhTR183WFg3MjBTQk5qb3pzeHNR?oc=5",
-     "published": "Thu, 10 Dec 2026 10:05:25 GMT",
+     "title": "Coconino County breaks ground on new operations center and vehicle storage building - Coconino.az.gov",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OaUlXemtrbWdYYWp5dktNdTd3a3UtYWNHT1ZJM2pJRGtRcnBhMEdCLUpQaHNjcmJ4NjZQT19FSlBBX0E5RmR4TFNsdkhKdmR3aXlzejdjUUh0MTlPcDB2UEVR?oc=5",
+     "published": "Thu, 10 Dec 2026 10:06:16 GMT",
      "source": "Coconino.az.gov",
      "new": true
     },
     {
-     "title": "Public health officials standardize definition of measles death - Arizona Daily Sun",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVTVqZ0FQOXBkNXpLV3Nfd2ZqZVFBSUNUc25nVTh0T3VnVE5XWjBIYVEzcWZLU2F2b3YybFRoNUI4bkVteFJhRjNaSkZ3cnl4TkVGS0Y2eC1QMEhCcThjVjgyRVh0UzJ6RjB5d2pnNTQzc2tWTk9aWU96bEZyOWE0RkoySHBLaGNHQklocW4zOHFtVllITmhVVlhKZS0xV2N6cnN0VTNwa0toVHN3OW1vTUttVHJ0OVpTV3JvUDhCbWJYV3Q1ZVVicTFPaUtHZXR1Vm5rNExFWWpTRUV4dDRDVkFZRHM?oc=5",
-     "published": "Mon, 14 Dec 2026 22:30:00 GMT",
-     "source": "Arizona Daily Sun",
+     "title": "Labor Day closures for Coconino County - Coconino.az.gov",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05ZGNKa1YxSW9jZXVLbjJ0eUloSlBxdEhUTGVlX2ZWTmVpVER5QTk5OWhIZnZNeU5zdzJ4WW9VXzhXZ3NhNEQ0M2oxQnhBWXhsVWxSVlQ5NWNrMDd6NmlVbXRB?oc=5",
+     "published": "Thu, 10 Dec 2026 10:03:42 GMT",
+     "source": "Coconino.az.gov",
      "new": false
     },
     {
-     "title": "Yavapai County confirms measles case in Prescott area - KNAU",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRm9VUF9CTmxfaklJOTlqREFtcVdmWHdHMnRHbDdzZGRyb2xqLWNCOGN4dU1xNzNBUDUwa2J5ZXpOWnBVa0hZWU0weWVIREw5U2dOd3J3RHIwd2pWX1BiTnkwN3BXbXhQOGwzTUZoaktmSG8yVmRKa1JGUFlsSDd0ZE9WTEVkNDEzUHdna2xkUnc4d2JZYmVBS3c4S2NnNnRzNzRSTFpTTGlpTFE?oc=5",
-     "published": "Thu, 16 Jul 2026 07:00:00 GMT",
-     "source": "KNAU",
+     "title": "Public health officials standardize definition of measles death - Arizona Daily Sun",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVTVqZ0FQOXBkNXpLV3Nfd2ZqZVFBSUNUc25nVTh0T3VnVE5XWjBIYVEzcWZLU2F2b3YybFRoNUI4bkVteFJhRjNaSkZ3cnl4TkVGS0Y2eC1QMEhCcThjVjgyRVh0UzJ6RjB5d2pnNTQzc2tWTk9aWU96bEZyOWE0RkoySHBLaGNHQklocW4zOHFtVllITmhVVlhKZS0xV2N6cnN0VTNwa0toVHN3OW1vTUttVHJ0OVpTV3JvUDhCbWJYV3Q1ZVVicTFPaUtHZXR1Vm5rNExFWWpTRUV4dDRDVkFZRHM?oc=5",
+     "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+     "source": "Arizona Daily Sun",
      "new": false
     },
     {
@@ -169,10 +162,17 @@
      "new": false
     },
     {
-     "title": "Labor Day closures for Coconino County - Coconino.az.gov",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05ZGNKa1YxSW9jZXVLbjJ0eUloSlBxdEhUTGVlX2ZWTmVpVER5QTk5OWhIZnZNeU5zdzJ4WW9VXzhXZ3NhNEQ0M2oxQnhBWXhsVWxSVlQ5NWNrMDd6NmlVbXRB?oc=5",
-     "published": "Thu, 10 Dec 2026 10:03:42 GMT",
+     "title": "Coconino County presents 22nd Annual Sustainable Building Tour - Coconino.az.gov",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNQUV3T0wxSDRpQXlFc0cxX1ZMNFl6TFQ1aUVJYkFDdDlfWGt2ZEJvTHMyVlduUWlGdV8wR2ZXTjFfbXdvSGhCS2dGSE85QzhTR183WFg3MjBTQk5qb3pzeHNR?oc=5",
+     "published": "Thu, 10 Dec 2026 10:05:25 GMT",
      "source": "Coconino.az.gov",
+     "new": false
+    },
+    {
+     "title": "Measles virus detected in Sedona wastewater samples - KNAU",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOFJUOUVBQ3lVQmtsakJSOTZLOEVSaTRzWk0xRTBZaHR4Qkg0ek4yR3N6YXNjZU1kcl9memRxYnBUT2loRW5VelVSd3plYWJXQ3UxV1NXcVhFQmVLNUtrenNwQ2EzOEx0TEVoZDNxSjZJZzVXMGhTUHJSeDlpY2NSdzVKWnVTYlUwQkgyWEhySHllQnVpa0tDVXJ5N2hKQWpDeUVsaDFSb2s?oc=5",
+     "published": "Tue, 14 Jul 2026 07:00:00 GMT",
+     "source": "KNAU",
      "new": false
     },
     {
@@ -208,13 +208,13 @@
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYk83ZlVDaWp4emJRSUJ5eV9vLVpuWHp0Ym53QzdfejV4cUxJUU9PS291Q2JiUjhycnpzOGtob1ExVzVKQ2FXYXhiT2Q1YVd5Ujl5SV93VzlLTDFQUmVzT3lFYS15b2k4QlN2UXlyVzhoR29yOS1yV252dUotZldvUUFzT0U2cjdnYUU5WDlRNTVtS3VUblZJRTBzQTR4VVhpTmhJZGpDUEZNWm9yNl9PXw?oc=5",
      "published": "Wed, 23 Dec 2026 16:56:38 GMT",
      "source": "AZ Family",
-     "new": true
+     "new": false
     },
     {
-     "title": "As U.S. loses measles elimination status, vaccination rates in Arizona continue to fall - KJZZ",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTWdPWDNHRGctcXF0cU1Ic2tEZkgtb3JNeTVtOFFDR19ES1RMeHFlZFFkUU12YXJHdkhqYWVOcjAwZjFqbk43a0RhVEFHNGVvOVg3a05PMmozdHJpQTBKcmxXVTkyM1hWYzB1eVM1TVpaWkRLOEY2b0t2eExGMFhZVlhfMWxfeWhndkFmM2o5ZWxqckFOY2FnM2lXeXMzYUg0WWRBYUIxTXRVSVQycjU0M1NnWU1UeEdkUGw0OXRZdnM3Tjg?oc=5",
-     "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-     "source": "KJZZ",
+     "title": "Multiple Public Exposures to Measles Identified in Maricopa County - Maricopa County (.gov)",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLeTc1UUdLVGtwOHhEQmJzaTBfRnc3ZzIyM1phZ2ttSllhM3RvejF3UXhmT3UzeG9tV0RkN19KWjBQUVlGbjVZVVhpX1J2R0lBOFBwN2VrY0hmTUlEVll5eGF3?oc=5",
+     "published": "Tue, 21 Jul 2026 22:44:19 GMT",
+     "source": "Maricopa County (.gov)",
      "new": false
     }
    ]
