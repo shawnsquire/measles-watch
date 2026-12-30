@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:32:07+00:00",
+ "generated_at": "2026-12-30T03:13:28+00:00",
  "cdc": null,
  "regions": [
   {
@@ -8,14 +8,14 @@
     {
      "name": "MDH measles page",
      "url": "https://health.maryland.gov/phpa/OIDEOR/IMMUN/pages/measles.aspx",
-     "ok": true,
+     "ok": false,
      "changed": false,
      "new_lines": []
     },
     {
      "name": "MDH measles hub",
      "url": "https://health.maryland.gov/measles/Pages/default.aspx",
-     "ok": true,
+     "ok": false,
      "changed": false,
      "new_lines": []
     }
@@ -33,13 +33,6 @@
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOWl2LV9rUldBbmFtcnl5ZEN2OUh5QmdxQXZyMV8tZjd0RXRkeHY0bjlDbEtpZVJ3dGtLSE5Nb1NfQnlGNWN6WmZnR0ZadW9rNmYtUG9TWS1uVEY1RWZYalE4Y1ZYMVBaUUxFMGhqcmU5ZUptVzlZN092MTM2NFNqYXlJXzlaZ1IteDNoOTV2QWg2bmtMV3dmbGIwbHNFeUp3dzk5Y2VjaHY?oc=5",
      "published": "Sat, 12 Dec 2026 08:00:00 GMT",
      "source": "WTOP News",
-     "new": false
-    },
-    {
-     "title": "Baltimore City confirms 3 measles cases after Mobtown Ballroom exposure alert - WBAL-TV",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRS03Ty16dVhSVTJWeWhWazA3aUhqR0txejktbDh2c0NRTGo1aklmZGF5SHpXWVdheVlxTk4wNHozTndjLVVoZTVxOHpHaEZKZWFRcjYyZHpBWTY0eUExd0RtbGZ5OU1TejRkZC1URTZ5Y2RiYl9qaUpXbzhSWEdUNmw2VnBpNFlWd3hvNGswYmZKVWNMcGJMdmRB?oc=5",
-     "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-     "source": "WBAL-TV",
      "new": false
     },
     {
@@ -64,17 +57,24 @@
      "new": false
     },
     {
-     "title": "Maryland Health Department confirms 3 measles cases in Baltimore City - WUSA9",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWGh4SkZsNVdXYmItcU9kREliYzlKSlV1bnJwSk9yZUE4SFlOT0l1UHF1Zlpfb3VTRGFFQk5pc1VKNEFxUVNQWDV0MXdhYWFIQnYzcmtZUUhRLU1teDl2anNVS1VyNzlkdVAwVG1fNDFMZmN3WHM3TFFhSGs4bmpNcUhRZmtkLXB3LWdyaWdMV2VBVk5EN0QyVVk4WmEzY09EUXpkdmIya0ZVTzM4bmpfVVliU251d0QwSVRqbndBa1RwU1ZZVzBlMXBCaVVvYnllUzQ1LXdvNk9aRDZfWnVUSTdR?oc=5",
-     "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-     "source": "WUSA9",
+     "title": "Measles cases surge in Virginia, Maryland ahead of holiday travel - DC News Now",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUDNyMHI3MXA2Mjl6LVVJMFRqV3A2VjF6MTB0VG5SU2x0dVJYRFZDcS1sZk9vakNvbE42UmZzd20zU1otWEVWRlpiYUM1QXZjTWMzQ24wX0dxS1NaV1NEZXRZQWc5c2hUWjA0aDZaWnBCNTlWSFAxTGJPQzdfTkJIeXB6X2NoT1NvSmZ3cnhHQk5MQnRkN0dlZU5oUzI2OXRfRzk1M2RR0gGrAUFVX3lxTE1mU2ZpTFdrMUlwcHBrLXJyVk5rY1pwRmd5WUpZOTBXdUVVWkV5NXlnWDhJbkR3Z3FETVBEWmVOUmxTQThvTmtxYUhlTVpMLXc1YjJNZkMwZkxwS1EzclI4QWY5aU4xZUtBSVI3VHktRnJ4Ukk0RzJOOTAxcWtfdHpmai1qb09tY0EweTJhbDZuTzlUaUFyeWMtUEdqeEM3dUdqQXVlQXJEd1pEYw?oc=5",
+     "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+     "source": "DC News Now",
      "new": false
     },
     {
-     "title": "Maryland: Three measles cases reported in Baltimore - Outbreak News Today",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRU00TFFMbjlaTnp0TTAwRXc0MnhuUHlCbVdBdVJlelY3Qjl3UUw5MUZfWFRaYjcxQ3VOVEVueDZIS1ItN195Vy14VVdZeHRkNG9GdUdrV1BHcGdBd2VmNE0ta1RwNjZGZnJDM0lEbjZORjVpdlp0YXB0THhNMVZ5c3MyaTg?oc=5",
-     "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-     "source": "Outbreak News Today",
+     "title": "MDH warns of measles exposure at music center - WBAL-TV",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbktvNDJmRnlnSndSQWFTcmxiaEI5WTdNaXFPMEZZSUUxaExiOWV4VG5FSHFkelFTMjBud1czc3F1cG1qZHVGdERpdVp3SmoxUzlBZU5LT1FNQ1pPYUZWQ2NrdjBRVThYdjlwTTV1NTJnc093MG5USFBYWDRGcHowVWVPN1BnNXdEb1ltSUxWVlhFWjg?oc=5",
+     "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+     "source": "WBAL-TV",
+     "new": false
+    },
+    {
+     "title": "Recent visitor to Strathmore had measles, Maryland health officials say - Bethesda Magazine",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wNE5zLTdyMWNqRlQxcFplMFFmdm5yemttVEY1TUFRd3NuNHJyamdtdDlZZTBNc0tVTzBkeHg0cHdtN0J3VzNJOWJYM2JKQXdEQTUtTDJzeUxDNEVUc24tbV8zcUJWV3pheEhJ?oc=5",
+     "published": "Sat, 12 Dec 2026 08:00:00 GMT",
+     "source": "Bethesda Magazine",
      "new": false
     },
     {
@@ -187,6 +187,34 @@
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRm9VUF9CTmxfaklJOTlqREFtcVdmWHdHMnRHbDdzZGRyb2xqLWNCOGN4dU1xNzNBUDUwa2J5ZXpOWnBVa0hZWU0weWVIREw5U2dOd3J3RHIwd2pWX1BiTnkwN3BXbXhQOGwzTUZoaktmSG8yVmRKa1JGUFlsSDd0ZE9WTEVkNDEzUHdna2xkUnc4d2JZYmVBS3c4S2NnNnRzNzRSTFpTTGlpTFE?oc=5",
      "published": "Thu, 16 Jul 2026 07:00:00 GMT",
      "source": "KNAU",
+     "new": false
+    },
+    {
+     "title": "Arizona has had 345 measles cases since 2025 - KOLD",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZU4tLU9hUzJhcHBESE5fNlFpeVRXUFdlcXJQMmRpaXFkaFFSazlRUlZuREFPQXM5WnFXV1RSalFDb0pOemh2WnJoT1pqVGJUMC1SUnl6WlNUaVJwbXkxN0tpN01ZQWlzaF9RUGRwVVdkV20tRDVyTGVUSnR1b0oyUnl6SQ?oc=5",
+     "published": "Mon, 28 Dec 2026 20:04:00 GMT",
+     "source": "KOLD",
+     "new": false
+    },
+    {
+     "title": "When the shield slips: What losing measles elimination means for Arizona families - Tucson Sentinel",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GUFExd2FwazlKMFJaRGROVVMwbWRzSU16QjVqUzVScmNLOUY4LVc2c3BiUW9zWnpqN2NEdjJUVkZ4aVBQbW5aM1lVR1ktOHNBME1ySUNIZFE3VDRHRXNRTEUxYlZ0S1FWZjZ1eEZoNExBM3dXTGc?oc=5",
+     "published": "Mon, 28 Dec 2026 23:53:00 GMT",
+     "source": "Tucson Sentinel",
+     "new": true
+    },
+    {
+     "title": "Tips to stay healthy as flu, RSV, COVID-19 and measles spreads in Arizona - KJZZ",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3BYaFBuSEdwQkk2cG80Z1h0b1NUX2c0RHVXbjA3eXdvMkNCa3pZZVUwai1HNEFvbVk1cWhCaTBGTzF6clNQQ0psM1V0RE1lRUQ3RUVHV2ZoTzhReE1tTDY0R1pHeWJ3eHduS2pLaklQOHJhczBEYmZCczM3bG1zX2FHalNPRDJiR3VjWnN0Z2hXcENBak93M21qcVJEa19QVU94UUZCVi1wWmV4bnJIdQ?oc=5",
+     "published": "Tue, 29 Dec 2026 15:47:00 GMT",
+     "source": "KJZZ",
+     "new": true
+    },
+    {
+     "title": "Arizona can fight measles without giving up parental choice | Opinion - azcentral.com and The Arizona Republic",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZHZsajE2X3dMdjhDZ3V6Ui1ld21YS2JydGItandHb1BVZGtRTk90T2hRX25rYlRKNUlZSURjb09xZzB6OURkcV9Qc0Y2SV9Wb1gxZzVTSEZ6OFEzcnpkY1V2YnU3X0ZKRkVNZFRRbnRvVlVSOXIzaVJkZ0plSnVNX3Nzc0tablo1VVg0VTQ3UmFnMWxaTFA4bzk4T256aG9ETWdjSUswU1RKWWlUSFVOdnlTcGNIcmlLUXc?oc=5",
+     "published": "Tue, 22 Dec 2026 12:02:00 GMT",
+     "source": "azcentral.com and The Arizona Republic",
      "new": false
     }
    ]
